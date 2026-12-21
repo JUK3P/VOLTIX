@@ -19,14 +19,12 @@ The product photos on the build cards, build details, top deal, and cart are loa
 | Skytech Gaming Azure 3 (Ryzen 7 7700) | Walmart | https://i5.walmartimages.com/asr/04391498-4cad-48a5-b308-463b73494ca8.d5e2fc3c302714a05413d067b830912d.jpeg |
 | STORMCRAFT PHANTOM | Newegg | https://c1.neweggimages.com/productimage/nb1280/83-420-035-01.jpg |
 
-## Home page photo
+## Home page image
 
-The home page hero photo is from Pexels and is used under the free Pexels license:
-https://www.pexels.com/license/
+The home page hero image (`hero-abs-cyclone.jpg`) is an illustration made for this demo. It was generated for VOLTIX with the ABS Cyclone Aqua listing photo as a reference:
+https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg
 
-| Where it is used | Photo title | Photographer | Source |
-| --- | --- | --- | --- |
-| Home hero | Modern Desktop Setup with Gaming PC and Monitor | Atahan Demir | https://www.pexels.com/photo/modern-desktop-setup-with-gaming-pc-and-monitor-30265371/ |
+It shows a gaming desk setup with a tower styled like the ABS Cyclone Aqua. It is not a photo of a physical PC, and the tower in it is not an exact unit.
 
 ## Logo
 

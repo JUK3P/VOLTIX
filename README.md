@@ -9,7 +9,7 @@ VOLTIX is a demo storefront that lists real prebuilt gaming PCs sold on Newegg, 
 - One static page: HTML, CSS, and plain JavaScript. No build step.
 - 12 real prebuilt gaming PCs, 4 from each store: Newegg, Amazon, and Walmart.
 - Prices, "was" prices, stock, and photos were checked on December 21, 2026. Each build links to its store listing.
-- Each build card, build detail, and top deal uses a product photo loaded from the store's own listing image. The home page photo is from Pexels (see [CREDITS.md](CREDITS.md)).
+- Each build card, build detail, and top deal uses a product photo loaded from the store's own listing image. The home page setup image is an illustration made for this demo, based on the ABS Cyclone Aqua listing photo (see [CREDITS.md](CREDITS.md)).
 - Filter by resolution (1080p, 1440p, 4K) and by store, search, sort, build details, and a cart saved in the browser.
 - Midnight blue and black color scheme, with a custom VOLTIX logo in the header and footer and a matching favicon.
 
@@ -24,4 +24,5 @@ This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is 
 - `script.js` — build data and all interactions
 - `logo.svg` — VOLTIX logo (emblem and wordmark)
 - `favicon.svg` — site icon (emblem only)
+- `hero-abs-cyclone.jpg` — home page setup image (illustration based on the ABS Cyclone Aqua listing photo)
 - `CREDITS.md` — photo and image credits
