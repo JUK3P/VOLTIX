@@ -1,242 +1,291 @@
 // =====================================
-// VOLTIX — PREBUILT GAMING PC STORE
-// Catalog, filters, cart, modal
+// VOLTIX — PREBUILT GAMING PC CATALOG
+// Real builds from Newegg, Amazon, and Walmart
+// Prices and stock checked December 21, 2026
 // =====================================
+
+const PRICE_CHECKED = "December 21, 2026";
+const PRICE_CHECKED_SHORT = "Dec 21, 2026";
 
 const PRODUCTS = [
     {
-        id: "spark-5060",
-        name: "VOLTIX Spark RTX 5060",
-        gpuShort: "RTX 5060",
-        gpu: "GeForce RTX 5060 8GB",
-        category: "1080p",
-        price: 749.99,
-        oldPrice: 849.99,
-        badge: "Starter pick",
-        rating: 4.6,
-        reviews: 156,
-        img: "https://images.pexels.com/photos/6913135/pexels-photo-6913135.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC tower with glowing blue and purple RGB fans behind a glass side panel",
-        specLine: "Ryzen 5 7600 · RTX 5060 · 16GB",
-        desc: "A tidy starter rig for 1080p esports and everyday games. The Spark pairs a fast six-core Ryzen CPU with the RTX 5060 for smooth, high-frame-rate play.",
-        features: [
-            "AMD Ryzen 5 7600 (6 cores)",
-            "GeForce RTX 5060 8GB",
-            "16GB DDR5 5600MHz",
-            "512GB NVMe SSD",
-            "3 RGB intake fans + glass side panel"
-        ]
-    },
-    {
-        id: "pulse-9060xt",
-        name: "VOLTIX Pulse RX 9060 XT",
-        gpuShort: "RX 9060 XT",
-        gpu: "Radeon RX 9060 XT 16GB",
-        category: "1080p",
-        price: 999.99,
-        oldPrice: 1099.99,
-        badge: "Best value",
-        rating: 4.7,
-        reviews: 128,
-        img: "https://images.pexels.com/photos/32973378/pexels-photo-32973378.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC with a glass side panel showing RGB lighting and a Radeon graphics card",
-        specLine: "Ryzen 5 9600X · RX 9060 XT · 32GB",
-        desc: "Max out 1080p and step into 1440p with 16GB of video memory. A balanced build with plenty of memory for modern titles.",
-        features: [
-            "AMD Ryzen 5 9600X (6 cores)",
-            "Radeon RX 9060 XT 16GB",
-            "32GB DDR5 6000MHz",
-            "1TB NVMe SSD",
-            "Mesh front case with 4 RGB fans"
-        ]
-    },
-    {
-        id: "drift-5060",
-        name: "VOLTIX Drift RTX 5060",
-        gpuShort: "RTX 5060",
-        gpu: "GeForce RTX 5060 8GB",
-        category: "1080p",
-        price: 849.99,
-        oldPrice: null,
-        badge: "Compact",
-        rating: 4.5,
-        reviews: 74,
-        img: "https://images.pexels.com/photos/6913130/pexels-photo-6913130.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Compact white-lit gaming PC tower with a glass panel and glowing RGB fans",
-        imgPos: "50% 45%",
-        specLine: "Ryzen 5 7500F · RTX 5060 · 16GB",
-        desc: "A smaller tower for desks with less room. Same 1080p performance as the Spark in a compact, quiet chassis.",
-        features: [
-            "AMD Ryzen 5 7500F (6 cores)",
-            "GeForce RTX 5060 8GB",
-            "16GB DDR5 5600MHz",
-            "1TB NVMe SSD",
-            "Compact micro-ATX tower"
-        ]
-    },
-    {
-        id: "vector-5070",
-        name: "VOLTIX Vector RTX 5070",
-        gpuShort: "RTX 5070",
-        gpu: "GeForce RTX 5070 12GB",
+        id: "azure-3-ultra7",
+        name: "Skytech Gaming Azure 3",
+        gpuShort: "RTX 5060 Ti",
+        gpu: "GeForce RTX 5060 Ti 8GB GDDR7",
         category: "1440p",
-        price: 1499.99,
-        oldPrice: 1629.99,
-        badge: "Most popular",
-        rating: 4.8,
-        reviews: 241,
-        img: "https://images.pexels.com/photos/33644890/pexels-photo-33644890.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC tower with a glass side panel and cool blue RGB lighting",
-        specLine: "Ryzen 7 7800X3D · RTX 5070 · 32GB",
-        desc: "The sweet spot for 1440p high-refresh gaming. The 7800X3D and RTX 5070 deliver high frames in demanding games with room to spare.",
+        price: 1399.00,
+        wasPrice: 1999.99,
+        retailer: "Walmart",
+        seller: "Walmart.com",
+        specLine: "Core Ultra 7 270K Plus · RTX 5060 Ti · 32GB",
+        desc: "A strong 1440p pick with a fast Intel CPU, 32GB of DDR5, and a 1TB Gen4 drive. Walmart lists $1,999.99 before this rollback.",
         features: [
-            "AMD Ryzen 7 7800X3D (8 cores)",
-            "GeForce RTX 5070 12GB",
-            "32GB DDR5 6000MHz",
-            "1TB NVMe SSD",
-            "360mm liquid cooler"
-        ]
-    },
-    {
-        id: "nova-9070xt",
-        name: "VOLTIX Nova RX 9070 XT",
-        gpuShort: "RX 9070 XT",
-        gpu: "Radeon RX 9070 XT 16GB",
-        category: "1440p",
-        price: 1599.99,
-        oldPrice: 1749.99,
-        badge: "Deal of the week",
-        tone: "deal",
-        rating: 4.8,
-        reviews: 187,
-        img: "https://images.pexels.com/photos/33796979/pexels-photo-33796979.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC with RGB lighting shining through a glass side panel",
-        specLine: "Ryzen 7 7800X3D · RX 9070 XT · 32GB",
-        desc: "Built for 1440p at high refresh rates and 4K on a big screen. The Nova pairs a 16GB Radeon GPU with 2TB of fast storage.",
-        features: [
-            "AMD Ryzen 7 7800X3D (8 cores)",
-            "Radeon RX 9070 XT 16GB",
-            "32GB DDR5 6000MHz",
-            "2TB NVMe SSD",
-            "360mm liquid cooler + 6 RGB fans"
-        ]
-    },
-    {
-        id: "striker-5070ti",
-        name: "VOLTIX Striker RTX 5070 Ti",
-        gpuShort: "RTX 5070 Ti",
-        gpu: "GeForce RTX 5070 Ti 16GB",
-        category: "1440p",
-        price: 1799.99,
-        oldPrice: null,
-        badge: "",
-        rating: 4.7,
-        reviews: 113,
-        img: "https://images.pexels.com/photos/29177041/pexels-photo-29177041.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Gaming PC tower with a glass side panel showing a liquid cooler and white-blue lighting",
-        specLine: "Core i5-14600KF · RTX 5070 Ti · 32GB",
-        desc: "A gaming-first build with 16GB of video memory for max-settings 1440p, ray tracing, and high-frame-rate esports.",
-        features: [
-            "Intel Core i5-14600KF (14 cores)",
-            "GeForce RTX 5070 Ti 16GB",
-            "32GB DDR5 6000MHz",
-            "1TB NVMe SSD",
-            "High-airflow mid-tower case"
-        ]
-    },
-    {
-        id: "rift-5070",
-        name: "VOLTIX Rift RTX 5070",
-        gpuShort: "RTX 5070",
-        gpu: "GeForce RTX 5070 12GB",
-        category: "1440p",
-        price: 1549.99,
-        oldPrice: null,
-        badge: "",
-        rating: 4.6,
-        reviews: 92,
-        img: "https://images.pexels.com/photos/39466026/pexels-photo-39466026.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Gaming PC interior lit by purple and blue RGB fans",
-        specLine: "Ryzen 7 9700X · RTX 5070 · 32GB",
-        desc: "Made for play and stream at once. Eight Zen 5 cores and the RTX 5070 handle gameplay, chat, and recording without breaking a sweat.",
-        features: [
-            "AMD Ryzen 7 9700X (8 cores)",
-            "GeForce RTX 5070 12GB",
-            "32GB DDR5 6000MHz",
-            "2TB NVMe SSD",
-            "240mm liquid cooler"
-        ]
-    },
-    {
-        id: "apex-5080",
-        name: "VOLTIX Apex RTX 5080",
-        gpuShort: "RTX 5080",
-        gpu: "GeForce RTX 5080 16GB",
-        category: "4K",
-        price: 2499.99,
-        oldPrice: 2699.99,
-        badge: "New",
-        rating: 4.9,
-        reviews: 146,
+            "Intel Core Ultra 7 270K Plus (up to 5.4GHz)",
+            "GeForce RTX 5060 Ti 8GB GDDR7",
+            "32GB DDR5-6000",
+            "1TB Gen4 NVMe SSD",
+            "850W 80+ Gold ATX 3 PSU"
+        ],
         img: "https://images.pexels.com/photos/33798620/pexels-photo-33798620.jpeg?auto=compress&cs=tinysrgb&w=1000",
         alt: "GeForce RTX graphics card inside a gaming PC with white and blue RGB lighting",
         imgPos: "50% 45%",
-        specLine: "Ryzen 7 9800X3D · RTX 5080 · 32GB",
-        desc: "4K gaming with every setting turned up. The Apex combines the best gaming CPU with the RTX 5080 for smooth, detailed frames.",
-        features: [
-            "AMD Ryzen 7 9800X3D (8 cores)",
-            "GeForce RTX 5080 16GB",
-            "32GB DDR5 6400MHz",
-            "2TB NVMe SSD",
-            "360mm liquid cooler + 6 RGB fans"
-        ]
+        url: "https://www.walmart.com/ip/Skytech-Gaming-Azure-3-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5060-Ti-8GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-850W-GOLD-ATX-3-PSU/20221119536"
     },
     {
-        id: "titan-5090",
-        name: "VOLTIX Titan RTX 5090",
-        gpuShort: "RTX 5090",
-        gpu: "GeForce RTX 5090 32GB",
-        category: "4K",
-        price: 3899.99,
-        oldPrice: null,
-        badge: "Flagship",
-        rating: 4.9,
-        reviews: 67,
-        img: "https://images.pexels.com/photos/33384272/pexels-photo-33384272.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "GeForce RTX graphics card and liquid cooling inside a gaming PC with bright teal RGB fans",
-        specLine: "Ryzen 9 9950X3D · RTX 5090 · 64GB",
-        desc: "No compromises. The Titan is built for 4K Ultra, high-refresh 4K, and heavy creative work with the RTX 5090 and 16 Zen 5 cores.",
+        id: "abs-cyclone-aqua",
+        name: "ABS Cyclone Aqua",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB GDDR7",
+        category: "1080p",
+        price: 1249.99,
+        wasPrice: 1599.99,
+        retailer: "Newegg",
+        seller: "Newegg",
+        specLine: "Core i5-14400F · RTX 5060 · 32GB",
+        desc: "A clean 1080p build with 32GB of memory and a 1TB NVMe drive. Newegg lists it at $1,599.99 before this sale.",
         features: [
-            "AMD Ryzen 9 9950X3D (16 cores)",
-            "GeForce RTX 5090 32GB",
-            "64GB DDR5 6000MHz",
-            "4TB NVMe SSD",
-            "360mm liquid cooler in a full tower"
-        ]
+            "Intel Core i5-14400F",
+            "ASUS Dual GeForce RTX 5060 8GB GDDR7",
+            "32GB Kingston Fury Beast DDR4-3200",
+            "1TB PCIe 4.0 NVMe SSD",
+            "ABS AC 95-B air cooler · 650W 80+ Gold PSU · Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/32973378/pexels-photo-32973378.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC with a glass side panel showing RGB lighting",
+        url: "https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-pc-geforce-rtx-5060-intel-core-i5-14400f-32gb-ddr4-1tb-nvme-ssd-c1a45n56r5/p/N82E16883362066"
     },
     {
-        id: "phantom-5080",
-        name: "VOLTIX Phantom RTX 5080",
-        gpuShort: "RTX 5080",
-        gpu: "GeForce RTX 5080 16GB",
-        category: "4K",
-        price: 2799.99,
-        oldPrice: null,
-        badge: "",
-        rating: 4.8,
-        reviews: 58,
-        img: "https://images.pexels.com/photos/33798617/pexels-photo-33798617.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "White and blue RGB liquid cooler inside a high-end gaming PC",
+        id: "skytech-crystal",
+        name: "Skytech Crystal Gaming PC",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB GDDR7",
+        category: "1080p",
+        price: 1499.99,
+        wasPrice: null,
+        retailer: "Amazon",
+        seller: null,
+        specLine: "Ryzen 7 5700 · RTX 5060 · 32GB",
+        desc: "A high-frame-rate 1080p build with 32GB of RAM and a 1TB M.2 drive. Amazon says it usually ships in 2 to 3 days.",
+        features: [
+            "AMD Ryzen 7 5700",
+            "GeForce RTX 5060 8GB GDDR7",
+            "32GB DDR4-3200",
+            "1TB NVMe M.2 SSD",
+            "650W 80+ Gold PSU · Windows 11"
+        ],
+        img: "https://images.pexels.com/photos/39466026/pexels-photo-39466026.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Gaming PC interior lit by purple and blue RGB fans",
+        url: "https://www.amazon.com/dp/B0G2RDTD1Y"
+    },
+    {
+        id: "mogpc-5700x",
+        name: "MOGPC Pre-Built Gaming Desktop",
+        gpuShort: "RTX 3050",
+        gpu: "GeForce RTX 3050 6GB",
+        category: "1080p",
+        price: 869.99,
+        wasPrice: 929.99,
+        retailer: "Walmart",
+        seller: "MOGPC Official Store",
+        specLine: "Ryzen 7 5700X · RTX 3050 · 16GB",
+        desc: "The lowest-priced PC in the lineup. A good entry point for 1080p games on a budget.",
+        features: [
+            "AMD Ryzen 7 5700X",
+            "GeForce RTX 3050 6GB",
+            "16GB DDR4-3200",
+            "512GB NVMe SSD",
+            "Windows 11"
+        ],
+        img: "https://images.pexels.com/photos/6913130/pexels-photo-6913130.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Compact gaming PC tower with a glass panel and glowing RGB fans",
         imgPos: "50% 45%",
-        specLine: "Core Ultra 9 285K · RTX 5080 · 64GB",
-        desc: "A 4K gaming and creation workstation. The Phantom adds 64GB of memory and a 4TB drive for editing, 3D work, and streaming.",
+        url: "https://www.walmart.com/ip/Pre-Built-Gaming-Desktop-PC-Ryzen-7-5700X-RTX-3050-512GB-16GB-RAM-Windows-11/21010865105"
+    },
+    {
+        id: "thermaltake-5750s",
+        name: "Thermaltake LCGS NE 5750S-V170S",
+        gpuShort: "RTX 3050",
+        gpu: "GeForce RTX 3050 6GB GDDR6",
+        category: "1080p",
+        price: 919.99,
+        wasPrice: 999.99,
+        retailer: "Newegg",
+        seller: "Newegg",
+        specLine: "Ryzen 7 5700 · RTX 3050 · 16GB",
+        desc: "A budget 1080p tower with a 1TB drive and a roomy air cooler. Sold and shipped by Newegg.",
         features: [
-            "Intel Core Ultra 9 285K (24 cores)",
-            "GeForce RTX 5080 16GB",
-            "64GB DDR5 6400MHz",
-            "4TB NVMe SSD",
-            "360mm liquid cooler in a white case"
-        ]
+            "AMD Ryzen 7 5700",
+            "GeForce RTX 3050 6GB GDDR6",
+            "16GB DDR4-3200",
+            "1TB NVMe SSD",
+            "ARGB tower air cooler · 650W PSU · Windows 11"
+        ],
+        img: "https://images.pexels.com/photos/6913135/pexels-photo-6913135.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC tower with glowing blue and purple RGB fans behind a glass side panel",
+        url: "https://www.newegg.com/p/N82E16883100175"
+    },
+    {
+        id: "kotin-value",
+        name: "KOTIN Value Gaming PC",
+        gpuShort: "RTX 3050",
+        gpu: "GeForce RTX 3050 6GB",
+        category: "1080p",
+        price: 899.99,
+        wasPrice: null,
+        retailer: "Amazon",
+        seller: null,
+        specLine: "Ryzen 5 5500 · RTX 3050 · 16GB",
+        desc: "A budget-friendly 1080p starter with 1TB of storage. Check the Amazon listing for the exact configuration.",
+        features: [
+            "AMD Ryzen 5 5500",
+            "GeForce RTX 3050 6GB",
+            "16GB DDR4",
+            "1TB SSD",
+            "650W 80+ Gold PSU · Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/33796979/pexels-photo-33796979.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC with RGB lighting shining through a glass side panel",
+        url: "https://www.amazon.com/dp/B0HP587Q4L"
+    },
+    {
+        id: "thermaltake-i1470",
+        name: "Thermaltake LCGS NE i1470-V170S R4",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB GDDR7",
+        category: "1440p",
+        price: 1769.99,
+        wasPrice: 1999.99,
+        retailer: "Newegg",
+        seller: "Newegg",
+        specLine: "Core i5-14400F · RTX 5070 · 32GB",
+        desc: "A 1440p build with 12GB of video memory and an 850W Gold power supply. Newegg lists $1,999.99 before this sale.",
+        features: [
+            "Intel Core i5-14400F",
+            "GeForce RTX 5070 12GB GDDR7",
+            "32GB DDR4-3200",
+            "1TB NVMe SSD",
+            "ARGB tower air cooler · 850W 80+ Gold ATX 3.0 PSU · Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/33644890/pexels-photo-33644890.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC tower with a glass side panel and cool blue RGB lighting",
+        url: "https://www.newegg.com/thermaltake-gaming-desktop-pc-geforce-rtx-5070-intel-core-i5-14400f-32gb-ddr4-1tb-nvme-ssd/p/N82E16883100156"
+    },
+    {
+        id: "cyberpowerpc-gxi",
+        name: "CyberPowerPC Gamer Xtreme",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB",
+        category: "1440p",
+        price: 2149.99,
+        wasPrice: null,
+        retailer: "Amazon",
+        seller: null,
+        specLine: "Ryzen 9 9900X · RTX 5070 · 32GB",
+        desc: "A gaming-first 1440p build with 12 cores and the RTX 5070. Amazon shows a typical price of $2,353.97 for this build.",
+        features: [
+            "AMD Ryzen 9 9900X",
+            "GeForce RTX 5070 12GB",
+            "32GB DDR5",
+            "1TB PCIe 4.0 SSD",
+            "Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/29177041/pexels-photo-29177041.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Gaming PC tower with a glass side panel showing a liquid cooler and white-blue lighting",
+        url: "https://www.amazon.com/dp/B0DXVFWSS7"
+    },
+    {
+        id: "archangel-5",
+        name: "Skytech Gaming Archangel 5",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB GDDR7",
+        category: "1440p",
+        price: 2299.99,
+        wasPrice: null,
+        retailer: "Walmart",
+        seller: "Walmart.com",
+        specLine: "Core Ultra 7 270K Plus · RTX 5070 · 32GB",
+        desc: "A strong 1440p tower with 32GB of fast DDR5 and a 1TB Gen4 drive. Sold by Walmart.com.",
+        features: [
+            "Intel Core Ultra 7 270K Plus (up to 5.4GHz)",
+            "GeForce RTX 5070 12GB GDDR7",
+            "32GB DDR5-6000",
+            "1TB Gen4 NVMe SSD",
+            "750W 80+ Gold PSU"
+        ],
+        img: "https://images.pexels.com/photos/38181602/pexels-photo-38181602.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Glass-panel gaming PC with white and blue RGB fans and a GeForce RTX graphics card on a shop desk",
+        url: "https://www.walmart.com/ip/Skytech-Gaming-Archangel-5-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5070-12GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-750W-GOLD-PSU-360/20231808976"
+    },
+    {
+        id: "kotin-x3d",
+        name: "KOTIN X3D Ultimate Gaming PC",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB",
+        category: "1440p",
+        price: 2499.99,
+        wasPrice: null,
+        retailer: "Amazon",
+        seller: null,
+        specLine: "Ryzen 7 9800X3D · RTX 5070 · 32GB",
+        desc: "Built around the 9800X3D, one of the fastest gaming CPUs. A high-frame-rate 1440p pick with a 1TB NVMe drive.",
+        features: [
+            "AMD Ryzen 7 9800X3D",
+            "GeForce RTX 5070 12GB",
+            "32GB DDR5 (2 × 16GB)",
+            "1TB PCIe 4.0 NVMe SSD",
+            "850W 80+ Gold PSU · Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/40566345/pexels-photo-40566345.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Gaming PC interior with white and purple RGB fans, liquid cooling, and a GeForce RTX graphics card",
+        url: "https://www.amazon.com/dp/B0H14YTD1G"
+    },
+    {
+        id: "skytech-azure-r7",
+        name: "Skytech Gaming Azure (Ryzen 7)",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB",
+        category: "1080p",
+        price: 1699.99,
+        wasPrice: null,
+        retailer: "Walmart",
+        seller: "Skytech",
+        specLine: "Ryzen 7 7700 · RTX 5060 · 32GB",
+        desc: "A Ryzen 7 build with 32GB of DDR5 and a 1TB Gen4 drive. Sold by Skytech on Walmart.",
+        features: [
+            "AMD Ryzen 7 7700",
+            "GeForce RTX 5060 8GB",
+            "32GB DDR5-6000",
+            "1TB Gen4 NVMe SSD",
+            "Windows 11"
+        ],
+        img: "https://images.pexels.com/photos/33798617/pexels-photo-33798617.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "White and blue RGB liquid cooler inside a gaming PC",
+        imgPos: "50% 45%",
+        url: "https://www.walmart.com/ip/Skytech-Azure-Gaming-PC-Desktop-AMD-Ryzen-7-7700-NVIDIA-GeForce-RTX-5060-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-Windows-11/17458305899"
+    },
+    {
+        id: "stormcraft-phantom",
+        name: "STORMCRAFT PHANTOM",
+        gpuShort: "RTX 5080",
+        gpu: "GeForce RTX 5080 16GB GDDR7",
+        category: "4K",
+        price: 3449.99,
+        wasPrice: 3899.99,
+        retailer: "Newegg",
+        seller: "Newegg",
+        specLine: "Core Ultra 7 265F · RTX 5080 · 32GB",
+        desc: "The 4K pick in the lineup. The RTX 5080 and a 360mm liquid cooler handle 4K Ultra settings. Newegg lists $3,899.99 before this sale.",
+        features: [
+            "Intel Core Ultra 7 265F",
+            "GeForce RTX 5080 16GB GDDR7",
+            "32GB DDR5-6000",
+            "2TB Gen4 NVMe SSD",
+            "360mm AIO liquid cooler · 850W 80+ Gold PSU · Windows 11 Home"
+        ],
+        img: "https://images.pexels.com/photos/33384272/pexels-photo-33384272.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "GeForce RTX graphics card and liquid cooling inside a gaming PC with bright RGB fans",
+        url: "https://www.newegg.com/stormcraft-gaming-desktop-pc-geforce-rtx-5080-intel-core-ultra-7-265f-32gb-ddr5-2tb-ssd-phantom/p/N82E16883420035"
     }
 ];
 
@@ -246,6 +295,7 @@ const productById = new Map(PRODUCTS.map(function (p) { return [p.id, p]; }));
 
 const state = {
     category: "All",
+    retailer: "All",
     search: "",
     sort: "featured",
     cart: new Map(),
@@ -261,6 +311,7 @@ const gridEl = $("product-grid");
 const resultsCountEl = $("results-count");
 const emptyEl = $("empty-state");
 const filterRowEl = $("filter-row");
+const retailerRowEl = $("retailer-row");
 const searchInput = $("search-input");
 const sortSelect = $("sort-select");
 const clearFiltersBtn = $("clear-filters");
@@ -271,7 +322,6 @@ const cartItemsEl = $("cart-items");
 const cartEmptyEl = $("cart-empty");
 const cartFootEl = $("cart-foot");
 const cartSubtotalEl = $("cart-subtotal");
-const cartShippingEl = $("cart-shipping");
 const cartTotalEl = $("cart-total");
 const cartShipNoteEl = $("cart-ship-note");
 const cartCountEl = $("cart-count");
@@ -283,11 +333,12 @@ const modalEl = $("product-modal");
 const modalImg = $("modal-img");
 const modalCategory = $("modal-category");
 const modalTitle = $("modal-title");
-const modalStars = $("modal-stars");
+const modalMeta = $("modal-meta");
 const modalPrice = $("modal-price");
 const modalOldPrice = $("modal-old-price");
 const modalDesc = $("modal-desc");
 const modalFeatures = $("modal-features");
+const modalStoreLink = $("modal-store-link");
 const modalQtyEl = $("modal-qty");
 
 const mainNav = $("main-nav");
@@ -305,6 +356,23 @@ function formatMoney(value) {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2
     });
+}
+
+function formatSave(amount) {
+    return "$" + amount.toLocaleString("en-US", {
+        minimumFractionDigits: amount % 1 === 0 ? 0 : 2,
+        maximumFractionDigits: 2
+    });
+}
+
+function storeLine(p) {
+    if (p.retailer === "Newegg") return "Sold and shipped by Newegg";
+    if (p.retailer === "Walmart") {
+        return p.seller === "Walmart.com"
+            ? "Sold by Walmart.com"
+            : "Sold by " + p.seller + " on Walmart";
+    }
+    return "Listed on Amazon";
 }
 
 function prefersReducedMotion() {
@@ -361,26 +429,26 @@ function getVisibleProducts() {
 
     const list = PRODUCTS.filter(function (p) {
         const matchCategory = state.category === "All" || p.category === state.category;
-        const haystack = [p.name, p.gpu, p.specLine, p.category, p.desc].join(" ").toLowerCase();
+        const matchRetailer = state.retailer === "All" || p.retailer === state.retailer;
+        const haystack = [p.name, p.gpu, p.specLine, p.category, p.retailer, p.seller || "", p.desc].join(" ").toLowerCase();
         const matchSearch = !query || haystack.indexOf(query) !== -1;
-        return matchCategory && matchSearch;
+        return matchCategory && matchRetailer && matchSearch;
     });
 
     if (state.sort === "price-asc") {
         list.sort(function (a, b) { return a.price - b.price; });
     } else if (state.sort === "price-desc") {
         list.sort(function (a, b) { return b.price - a.price; });
-    } else if (state.sort === "rating") {
-        list.sort(function (a, b) { return b.rating - a.rating || b.reviews - a.reviews; });
     }
 
     return list;
 }
 
 function productCardHTML(p) {
-    const badgeClass = p.tone === "deal" ? " is-deal" : "";
-    const badge = p.badge ? '<span class="product-badge' + badgeClass + '">' + p.badge + "</span>" : "";
-    const oldPrice = p.oldPrice ? "<s>" + formatMoney(p.oldPrice) + "</s>" : "";
+    const saveBadge = p.wasPrice
+        ? '<span class="product-save">Save ' + formatSave(p.wasPrice - p.price) + "</span>"
+        : "";
+    const oldPrice = p.wasPrice ? "<s>" + formatMoney(p.wasPrice) + "</s>" : "";
     const pos = p.imgPos ? ' style="object-position:' + p.imgPos + '"' : "";
 
     return (
@@ -389,7 +457,8 @@ function productCardHTML(p) {
                 '<button type="button" class="product-media-btn" data-open="' + p.id + '" aria-label="View details for ' + p.name + '">' +
                     '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy"' + pos + ">" +
                 "</button>" +
-                badge +
+                '<span class="product-badge is-store">' + p.retailer + "</span>" +
+                saveBadge +
             "</div>" +
             '<div class="product-info">' +
                 '<div class="product-meta">' +
@@ -400,8 +469,7 @@ function productCardHTML(p) {
                     '<button type="button" data-open="' + p.id + '">' + p.name + "</button>" +
                 "</h3>" +
                 '<p class="product-spec">' + p.specLine + "</p>" +
-                '<p class="product-rating"><span class="star" aria-hidden="true">★</span> ' +
-                    p.rating.toFixed(1) + ' <span>(' + p.reviews + ")</span></p>" +
+                '<p class="product-store">' + p.retailer + " · Checked " + PRICE_CHECKED_SHORT + "</p>" +
                 '<div class="product-foot">' +
                     '<p class="price">' + oldPrice + "<strong>" + formatMoney(p.price) + "</strong></p>" +
                     '<button type="button" class="add-btn" data-add="' + p.id + '" aria-label="Add ' + p.name + ' to cart">Add to cart</button>' +
@@ -424,9 +492,13 @@ function renderProducts() {
 }
 
 function updateFilterChips() {
-    const chips = filterRowEl.querySelectorAll(".filter-chip");
-    chips.forEach(function (chip) {
+    filterRowEl.querySelectorAll(".filter-chip").forEach(function (chip) {
         const active = chip.dataset.filter === state.category;
+        chip.classList.toggle("is-active", active);
+        chip.setAttribute("aria-pressed", String(active));
+    });
+    retailerRowEl.querySelectorAll(".filter-chip").forEach(function (chip) {
+        const active = chip.dataset.retailer === state.retailer;
         chip.classList.toggle("is-active", active);
         chip.setAttribute("aria-pressed", String(active));
     });
@@ -482,7 +554,7 @@ function updateCartUI() {
                 '<img src="' + p.img + '" alt="">' +
                 '<div class="cart-item-info">' +
                     '<p class="cart-item-name">' + p.name + "</p>" +
-                    '<p class="cart-item-unit">' + formatMoney(p.price) + " each</p>" +
+                    '<p class="cart-item-unit">' + formatMoney(p.price) + " each · " + p.retailer + "</p>" +
                     '<div class="qty-control qty-small">' +
                         '<button type="button" data-cart-dec="' + p.id + '" aria-label="Decrease quantity for ' + p.name + '">−</button>' +
                         "<span>" + qty + "</span>" +
@@ -501,9 +573,9 @@ function updateCartUI() {
     const subtotal = cartSubtotal();
 
     cartSubtotalEl.textContent = formatMoney(subtotal);
-    cartShippingEl.textContent = "Free";
     cartTotalEl.textContent = formatMoney(subtotal);
-    cartShipNoteEl.textContent = "Free shipping is included on every build.";
+    cartShipNoteEl.textContent =
+        "Demo cart only. Prices were checked " + PRICE_CHECKED + " at the listed store. Tax and shipping are set by the store.";
 
     checkoutNoticeEl.hidden = true;
 }
@@ -605,13 +677,13 @@ function openProduct(id) {
     modalImg.alt = p.alt;
     modalImg.style.objectPosition = p.imgPos || "";
 
-    modalCategory.textContent = "VOLTIX · " + p.category + " build";
+    modalCategory.textContent = p.category + " build";
     modalTitle.textContent = p.name;
-    modalStars.textContent = "★ " + p.rating.toFixed(1) + " (" + p.reviews + " reviews)";
+    modalMeta.textContent = storeLine(p) + " · Price checked " + PRICE_CHECKED;
 
     modalPrice.textContent = formatMoney(p.price);
-    if (p.oldPrice) {
-        modalOldPrice.textContent = formatMoney(p.oldPrice);
+    if (p.wasPrice) {
+        modalOldPrice.textContent = formatMoney(p.wasPrice);
         modalOldPrice.hidden = false;
     } else {
         modalOldPrice.hidden = true;
@@ -621,6 +693,10 @@ function openProduct(id) {
     modalFeatures.innerHTML = p.features.map(function (feature) {
         return "<li>" + feature + "</li>";
     }).join("");
+
+    modalStoreLink.href = p.url;
+    modalStoreLink.textContent = "View at " + p.retailer + " ↗";
+    modalStoreLink.setAttribute("aria-label", "View " + p.name + " on " + p.retailer + " (opens in a new tab)");
 
     modalQtyEl.textContent = "1";
     $("modal-add").textContent = "Add to cart — " + formatMoney(p.price);
@@ -669,6 +745,7 @@ document.addEventListener("click", function (event) {
     const categoryTrigger = event.target.closest("[data-category]");
     if (categoryTrigger) {
         state.category = categoryTrigger.dataset.category;
+        state.retailer = "All";
         state.search = "";
         searchInput.value = "";
         updateFilterChips();
@@ -687,6 +764,15 @@ filterRowEl.addEventListener("click", function (event) {
     renderProducts();
 });
 
+retailerRowEl.addEventListener("click", function (event) {
+    const chip = event.target.closest(".filter-chip");
+    if (!chip) return;
+
+    state.retailer = chip.dataset.retailer;
+    updateFilterChips();
+    renderProducts();
+});
+
 searchInput.addEventListener("input", function () {
     state.search = searchInput.value;
     renderProducts();
@@ -699,6 +785,7 @@ sortSelect.addEventListener("change", function () {
 
 clearFiltersBtn.addEventListener("click", function () {
     state.category = "All";
+    state.retailer = "All";
     state.search = "";
     state.sort = "featured";
     searchInput.value = "";
