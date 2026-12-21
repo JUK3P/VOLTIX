@@ -1,229 +1,245 @@
 // =====================================
-// VOLTIX — DEMO ELECTRONICS STORE
-// Product catalog, filters, cart, modal
+// VOLTIX — PREBUILT GAMING PC STORE
+// Catalog, filters, cart, modal
 // =====================================
 
 const PRODUCTS = [
     {
-        id: "samsung-qled-65",
-        name: "Samsung 65-inch QLED 4K Smart TV",
-        brand: "Samsung",
-        category: "TVs",
-        price: 899.99,
-        oldPrice: 1099.99,
-        badge: "Best seller",
-        rating: 4.8,
-        reviews: 214,
-        img: "https://images.pexels.com/photos/39338468/pexels-photo-39338468.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Samsung QLED TV on a wall above a sideboard with two wooden speakers",
-        imgPos: "100% 50%",
-        desc: "A bright, colorful 65-inch QLED screen with a 120Hz refresh rate, made for movies, sports, and next-gen consoles.",
-        features: [
-            "65-inch QLED 4K display",
-            "120Hz refresh rate",
-            "Quantum HDR",
-            "Built-in smart apps",
-            "Three HDMI ports"
-        ]
-    },
-    {
-        id: "lg-uhd-55",
-        name: "LG 55-inch 4K Smart TV",
-        brand: "LG",
-        category: "TVs",
-        price: 529.99,
-        oldPrice: 599.99,
-        badge: "",
+        id: "spark-5060",
+        name: "VOLTIX Spark RTX 5060",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB",
+        category: "1080p",
+        price: 749.99,
+        oldPrice: 849.99,
+        badge: "Starter pick",
         rating: 4.6,
-        reviews: 168,
-        img: "https://images.pexels.com/photos/5755711/pexels-photo-5755711.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Flat-screen TV in a bright modern living room above a wooden cabinet",
-        desc: "A slim 55-inch 4K TV with vivid color and built-in streaming apps for everyday watching.",
+        reviews: 156,
+        img: "https://images.pexels.com/photos/6913135/pexels-photo-6913135.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC tower with glowing blue and purple RGB fans behind a glass side panel",
+        specLine: "Ryzen 5 7600 · RTX 5060 · 16GB",
+        desc: "A tidy starter rig for 1080p esports and everyday games. The Spark pairs a fast six-core Ryzen CPU with the RTX 5060 for smooth, high-frame-rate play.",
         features: [
-            "55-inch 4K UHD display",
-            "HDR10 Pro",
-            "Built-in streaming apps",
-            "Two HDMI ports",
-            "Slim wall-friendly design"
+            "AMD Ryzen 5 7600 (6 cores)",
+            "GeForce RTX 5060 8GB",
+            "16GB DDR5 5600MHz",
+            "512GB NVMe SSD",
+            "3 RGB intake fans + glass side panel"
         ]
     },
     {
-        id: "playstation-5",
-        name: "Sony PlayStation 5 Console",
-        brand: "Sony",
-        category: "Gaming",
-        price: 499.99,
+        id: "pulse-9060xt",
+        name: "VOLTIX Pulse RX 9060 XT",
+        gpuShort: "RX 9060 XT",
+        gpu: "Radeon RX 9060 XT 16GB",
+        category: "1080p",
+        price: 999.99,
+        oldPrice: 1099.99,
+        badge: "Best value",
+        rating: 4.7,
+        reviews: 128,
+        img: "https://images.pexels.com/photos/32973378/pexels-photo-32973378.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC with a glass side panel showing RGB lighting and a Radeon graphics card",
+        specLine: "Ryzen 5 9600X · RX 9060 XT · 32GB",
+        desc: "Max out 1080p and step into 1440p with 16GB of video memory. A balanced build with plenty of memory for modern titles.",
+        features: [
+            "AMD Ryzen 5 9600X (6 cores)",
+            "Radeon RX 9060 XT 16GB",
+            "32GB DDR5 6000MHz",
+            "1TB NVMe SSD",
+            "Mesh front case with 4 RGB fans"
+        ]
+    },
+    {
+        id: "drift-5060",
+        name: "VOLTIX Drift RTX 5060",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB",
+        category: "1080p",
+        price: 849.99,
         oldPrice: null,
-        badge: "New",
-        rating: 4.9,
-        reviews: 302,
-        img: "https://images.pexels.com/photos/32967534/pexels-photo-32967534.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "White PlayStation 5 console with a DualSense controller on a wooden table",
-        imgPos: "50% 62%",
-        desc: "The PlayStation 5 console with a 1TB SSD, 4K gaming up to 120 fps, and one DualSense wireless controller.",
-        features: [
-            "1TB SSD storage",
-            "4K gaming up to 120 fps",
-            "DualSense wireless controller included",
-            "Ray tracing support",
-            "Wi-Fi 6"
-        ]
-    },
-    {
-        id: "fantech-w7",
-        name: "Fantech W7 RGB Gaming Headset",
-        brand: "Fantech",
-        category: "Gaming",
-        price: 59.99,
-        oldPrice: 79.99,
-        badge: "Deal",
-        tone: "deal",
+        badge: "Compact",
         rating: 4.5,
-        reviews: 87,
-        img: "https://images.pexels.com/photos/16168353/pexels-photo-16168353.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black Fantech gaming headset with RGB lighting on a dark table",
-        desc: "A comfy over-ear gaming headset with virtual 7.1 surround sound, a noise-cancelling mic, and RGB lighting.",
+        reviews: 74,
+        img: "https://images.pexels.com/photos/6913130/pexels-photo-6913130.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Compact white-lit gaming PC tower with a glass panel and glowing RGB fans",
+        imgPos: "50% 45%",
+        specLine: "Ryzen 5 7500F · RTX 5060 · 16GB",
+        desc: "A smaller tower for desks with less room. Same 1080p performance as the Spark in a compact, quiet chassis.",
         features: [
-            "Virtual 7.1 surround sound",
-            "Noise-cancelling microphone",
-            "RGB lighting",
-            "Soft memory-foam earcups",
-            "Works with PC and consoles"
+            "AMD Ryzen 5 7500F (6 cores)",
+            "GeForce RTX 5060 8GB",
+            "16GB DDR5 5600MHz",
+            "1TB NVMe SSD",
+            "Compact micro-ATX tower"
         ]
     },
     {
-        id: "sony-wh1000xm4",
-        name: "Sony WH-1000XM4 Wireless Headphones",
-        brand: "Sony",
-        category: "Audio",
-        price: 279.99,
-        oldPrice: 349.99,
+        id: "vector-5070",
+        name: "VOLTIX Vector RTX 5070",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB",
+        category: "1440p",
+        price: 1499.99,
+        oldPrice: 1629.99,
+        badge: "Most popular",
+        rating: 4.8,
+        reviews: 241,
+        img: "https://images.pexels.com/photos/33644890/pexels-photo-33644890.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC tower with a glass side panel and cool blue RGB lighting",
+        specLine: "Ryzen 7 7800X3D · RTX 5070 · 32GB",
+        desc: "The sweet spot for 1440p high-refresh gaming. The 7800X3D and RTX 5070 deliver high frames in demanding games with room to spare.",
+        features: [
+            "AMD Ryzen 7 7800X3D (8 cores)",
+            "GeForce RTX 5070 12GB",
+            "32GB DDR5 6000MHz",
+            "1TB NVMe SSD",
+            "360mm liquid cooler"
+        ]
+    },
+    {
+        id: "nova-9070xt",
+        name: "VOLTIX Nova RX 9070 XT",
+        gpuShort: "RX 9070 XT",
+        gpu: "Radeon RX 9070 XT 16GB",
+        category: "1440p",
+        price: 1599.99,
+        oldPrice: 1749.99,
         badge: "Deal of the week",
         tone: "deal",
         rating: 4.8,
-        reviews: 231,
-        img: "https://images.pexels.com/photos/14541034/pexels-photo-14541034.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black Sony wireless headphones lit by blue and purple light on a dark background",
-        desc: "Quiet the world with industry-leading noise cancelling, 30-hour battery life, and premium comfort.",
+        reviews: 187,
+        img: "https://images.pexels.com/photos/33796979/pexels-photo-33796979.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Black gaming PC with RGB lighting shining through a glass side panel",
+        specLine: "Ryzen 7 7800X3D · RX 9070 XT · 32GB",
+        desc: "Built for 1440p at high refresh rates and 4K on a big screen. The Nova pairs a 16GB Radeon GPU with 2TB of fast storage.",
         features: [
-            "Industry-leading noise cancelling",
-            "Up to 30-hour battery",
-            "Quick charge: 10 minutes for 5 hours",
-            "Touch controls",
-            "Multipoint Bluetooth pairing"
+            "AMD Ryzen 7 7800X3D (8 cores)",
+            "Radeon RX 9070 XT 16GB",
+            "32GB DDR5 6000MHz",
+            "2TB NVMe SSD",
+            "360mm liquid cooler + 6 RGB fans"
         ]
     },
     {
-        id: "hk-onyx-8",
-        name: "Harman Kardon Onyx Studio 8 Speaker",
-        brand: "Harman Kardon",
-        category: "Audio",
-        price: 199.99,
-        oldPrice: 249.99,
-        badge: "Deal",
-        tone: "deal",
+        id: "striker-5070ti",
+        name: "VOLTIX Striker RTX 5070 Ti",
+        gpuShort: "RTX 5070 Ti",
+        gpu: "GeForce RTX 5070 Ti 16GB",
+        category: "1440p",
+        price: 1799.99,
+        oldPrice: null,
+        badge: "",
         rating: 4.7,
-        reviews: 119,
-        img: "https://images.pexels.com/photos/20802444/pexels-photo-20802444.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Harman Kardon Onyx Studio 8 speaker against a bold orange background",
-        desc: "A bold, room-filling wireless speaker with a sleek aluminum handle and up to 8 hours of playtime.",
+        reviews: 113,
+        img: "https://images.pexels.com/photos/29177041/pexels-photo-29177041.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Gaming PC tower with a glass side panel showing a liquid cooler and white-blue lighting",
+        specLine: "Core i5-14600KF · RTX 5070 Ti · 32GB",
+        desc: "A gaming-first build with 16GB of video memory for max-settings 1440p, ray tracing, and high-frame-rate esports.",
         features: [
-            "50W total output",
-            "Up to 8-hour battery",
-            "Bluetooth 5.2",
-            "Built-in speakerphone",
-            "Aluminum carry handle"
+            "Intel Core i5-14600KF (14 cores)",
+            "GeForce RTX 5070 Ti 16GB",
+            "32GB DDR5 6000MHz",
+            "1TB NVMe SSD",
+            "High-airflow mid-tower case"
         ]
     },
     {
-        id: "macbook-air-m2",
-        name: "Apple MacBook Air 13.6-inch (M2)",
-        brand: "Apple",
-        category: "Computers",
-        price: 899.99,
-        oldPrice: 999.99,
-        badge: "Popular",
-        rating: 4.8,
-        reviews: 176,
-        img: "https://images.pexels.com/photos/25839642/pexels-photo-25839642.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Silver MacBook laptop closed against a black background",
-        desc: "Thin, light, and fast. The M2 MacBook Air is built for work, study, and everything in between.",
-        features: [
-            "Apple M2 chip",
-            "8GB unified memory",
-            "256GB SSD storage",
-            "13.6-inch Liquid Retina display",
-            "Up to 18 hours of battery"
-        ]
-    },
-    {
-        id: "dell-u2723qe",
-        name: "Dell UltraSharp 27-inch 4K USB-C Monitor",
-        brand: "Dell",
-        category: "Computers",
-        price: 499.99,
-        oldPrice: 619.99,
+        id: "rift-5070",
+        name: "VOLTIX Rift RTX 5070",
+        gpuShort: "RTX 5070",
+        gpu: "GeForce RTX 5070 12GB",
+        category: "1440p",
+        price: 1549.99,
+        oldPrice: null,
         badge: "",
         rating: 4.6,
-        reviews: 98,
-        img: "https://images.pexels.com/photos/14127564/pexels-photo-14127564.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Desk with a large monitor, laptop, keyboard, and blue ambient light",
-        desc: "A color-accurate 27-inch 4K monitor that connects and charges your laptop with one USB-C cable.",
+        reviews: 92,
+        img: "https://images.pexels.com/photos/39466026/pexels-photo-39466026.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "Gaming PC interior lit by purple and blue RGB fans",
+        specLine: "Ryzen 7 9700X · RTX 5070 · 32GB",
+        desc: "Made for play and stream at once. Eight Zen 5 cores and the RTX 5070 handle gameplay, chat, and recording without breaking a sweat.",
         features: [
-            "27-inch 4K IPS Black panel",
-            "USB-C with 90W charging",
-            "HDR support",
-            "Height and tilt adjustable stand",
-            "Four USB ports"
+            "AMD Ryzen 7 9700X (8 cores)",
+            "GeForce RTX 5070 12GB",
+            "32GB DDR5 6000MHz",
+            "2TB NVMe SSD",
+            "240mm liquid cooler"
         ]
     },
     {
-        id: "iphone-14-pro",
-        name: "Apple iPhone 14 Pro (256GB)",
-        brand: "Apple",
-        category: "Mobile",
-        price: 899.99,
-        oldPrice: 999.99,
-        badge: "Save $100",
-        tone: "deal",
-        rating: 4.7,
-        reviews: 204,
-        img: "https://images.pexels.com/photos/30353222/pexels-photo-30353222.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black iPhone standing on a dark background showing its back and triple camera",
-        desc: "A powerful phone with a 48MP main camera, an always-on display, and the fast A16 Bionic chip.",
+        id: "apex-5080",
+        name: "VOLTIX Apex RTX 5080",
+        gpuShort: "RTX 5080",
+        gpu: "GeForce RTX 5080 16GB",
+        category: "4K",
+        price: 2499.99,
+        oldPrice: 2699.99,
+        badge: "New",
+        rating: 4.9,
+        reviews: 146,
+        img: "https://images.pexels.com/photos/33798620/pexels-photo-33798620.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "GeForce RTX graphics card inside a gaming PC with white and blue RGB lighting",
+        imgPos: "50% 45%",
+        specLine: "Ryzen 7 9800X3D · RTX 5080 · 32GB",
+        desc: "4K gaming with every setting turned up. The Apex combines the best gaming CPU with the RTX 5080 for smooth, detailed frames.",
         features: [
-            "6.1-inch Super Retina XDR display",
-            "48MP main camera",
-            "A16 Bionic chip",
-            "256GB storage",
-            "5G support"
+            "AMD Ryzen 7 9800X3D (8 cores)",
+            "GeForce RTX 5080 16GB",
+            "32GB DDR5 6400MHz",
+            "2TB NVMe SSD",
+            "360mm liquid cooler + 6 RGB fans"
         ]
     },
     {
-        id: "apple-watch-se",
-        name: "Apple Watch SE (2nd Gen)",
-        brand: "Apple",
-        category: "Mobile",
-        price: 229.99,
-        oldPrice: 249.99,
+        id: "titan-5090",
+        name: "VOLTIX Titan RTX 5090",
+        gpuShort: "RTX 5090",
+        gpu: "GeForce RTX 5090 32GB",
+        category: "4K",
+        price: 3899.99,
+        oldPrice: null,
+        badge: "Flagship",
+        rating: 4.9,
+        reviews: 67,
+        img: "https://images.pexels.com/photos/33384272/pexels-photo-33384272.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "GeForce RTX graphics card and liquid cooling inside a gaming PC with bright teal RGB fans",
+        specLine: "Ryzen 9 9950X3D · RTX 5090 · 64GB",
+        desc: "No compromises. The Titan is built for 4K Ultra, high-refresh 4K, and heavy creative work with the RTX 5090 and 16 Zen 5 cores.",
+        features: [
+            "AMD Ryzen 9 9950X3D (16 cores)",
+            "GeForce RTX 5090 32GB",
+            "64GB DDR5 6000MHz",
+            "4TB NVMe SSD",
+            "360mm liquid cooler in a full tower"
+        ]
+    },
+    {
+        id: "phantom-5080",
+        name: "VOLTIX Phantom RTX 5080",
+        gpuShort: "RTX 5080",
+        gpu: "GeForce RTX 5080 16GB",
+        category: "4K",
+        price: 2799.99,
+        oldPrice: null,
         badge: "",
-        rating: 4.5,
-        reviews: 132,
-        img: "https://images.pexels.com/photos/12955888/pexels-photo-12955888.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "White Apple Watch with a white sport band on a dark gray surface",
-        desc: "The essential Apple Watch for fitness, calls, and notifications, with heart-rate tracking and crash detection.",
+        rating: 4.8,
+        reviews: 58,
+        img: "https://images.pexels.com/photos/33798617/pexels-photo-33798617.jpeg?auto=compress&cs=tinysrgb&w=1000",
+        alt: "White and blue RGB liquid cooler inside a high-end gaming PC",
+        imgPos: "50% 45%",
+        specLine: "Core Ultra 9 285K · RTX 5080 · 64GB",
+        desc: "A 4K gaming and creation workstation. The Phantom adds 64GB of memory and a 4TB drive for editing, 3D work, and streaming.",
         features: [
-            "Heart-rate monitoring",
-            "Sleep tracking",
-            "Crash detection",
-            "Water resistant to 50m",
-            "Up to 18 hours of battery"
+            "Intel Core Ultra 9 285K (24 cores)",
+            "GeForce RTX 5080 16GB",
+            "64GB DDR5 6400MHz",
+            "4TB NVMe SSD",
+            "360mm liquid cooler in a white case"
         ]
     }
 ];
 
-const FREE_SHIPPING_AT = 75;
-const SHIPPING_FEE = 9.99;
 const CART_KEY = "voltix-cart-v1";
 
 const productById = new Map(PRODUCTS.map(function (p) { return [p.id, p]; }));
@@ -345,7 +361,7 @@ function getVisibleProducts() {
 
     const list = PRODUCTS.filter(function (p) {
         const matchCategory = state.category === "All" || p.category === state.category;
-        const haystack = [p.name, p.brand, p.category, p.desc].join(" ").toLowerCase();
+        const haystack = [p.name, p.gpu, p.specLine, p.category, p.desc].join(" ").toLowerCase();
         const matchSearch = !query || haystack.indexOf(query) !== -1;
         return matchCategory && matchSearch;
     });
@@ -377,12 +393,13 @@ function productCardHTML(p) {
             "</div>" +
             '<div class="product-info">' +
                 '<div class="product-meta">' +
-                    '<span class="product-brand">' + p.brand + "</span>" +
+                    '<span class="product-brand">' + p.gpuShort + "</span>" +
                     '<span class="product-cat">' + p.category + "</span>" +
                 "</div>" +
                 '<h3 class="product-name">' +
                     '<button type="button" data-open="' + p.id + '">' + p.name + "</button>" +
                 "</h3>" +
+                '<p class="product-spec">' + p.specLine + "</p>" +
                 '<p class="product-rating"><span class="star" aria-hidden="true">★</span> ' +
                     p.rating.toFixed(1) + ' <span>(' + p.reviews + ")</span></p>" +
                 '<div class="product-foot">' +
@@ -399,7 +416,7 @@ function renderProducts() {
 
     gridEl.innerHTML = list.map(productCardHTML).join("");
     resultsCountEl.textContent =
-        "Showing " + list.length + (list.length === 1 ? " product" : " products");
+        "Showing " + list.length + (list.length === 1 ? " build" : " builds");
 
     const isEmpty = list.length === 0;
     emptyEl.hidden = !isEmpty;
@@ -482,18 +499,11 @@ function updateCartUI() {
     cartItemsEl.innerHTML = rows.join("");
 
     const subtotal = cartSubtotal();
-    const shipping = subtotal >= FREE_SHIPPING_AT ? 0 : SHIPPING_FEE;
 
     cartSubtotalEl.textContent = formatMoney(subtotal);
-    cartShippingEl.textContent = shipping === 0 ? "Free" : formatMoney(shipping);
-    cartTotalEl.textContent = formatMoney(subtotal + shipping);
-
-    if (subtotal >= FREE_SHIPPING_AT) {
-        cartShipNoteEl.textContent = "You unlocked free shipping.";
-    } else {
-        cartShipNoteEl.textContent =
-            "Add " + formatMoney(FREE_SHIPPING_AT - subtotal) + " more for free shipping.";
-    }
+    cartShippingEl.textContent = "Free";
+    cartTotalEl.textContent = formatMoney(subtotal);
+    cartShipNoteEl.textContent = "Free shipping is included on every build.";
 
     checkoutNoticeEl.hidden = true;
 }
@@ -595,7 +605,7 @@ function openProduct(id) {
     modalImg.alt = p.alt;
     modalImg.style.objectPosition = p.imgPos || "";
 
-    modalCategory.textContent = p.brand + " · " + p.category;
+    modalCategory.textContent = "VOLTIX · " + p.category + " build";
     modalTitle.textContent = p.name;
     modalStars.textContent = "★ " + p.rating.toFixed(1) + " (" + p.reviews + " reviews)";
 
