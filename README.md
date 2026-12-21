@@ -11,7 +11,7 @@ VOLTIX is a demo storefront that lists real prebuilt gaming PCs sold on Newegg, 
 - Prices, "was" prices, stock, and photos were checked on December 21, 2026. Each build links to its store listing.
 - Each build card, build detail, and top deal uses a product photo loaded from the store's own listing image. The home page photo is from Pexels (see [CREDITS.md](CREDITS.md)).
 - Filter by resolution (1080p, 1440p, 4K) and by store, search, sort, build details, and a cart saved in the browser.
-- Midnight blue and black color scheme.
+- Midnight blue and black color scheme, with a custom VOLTIX logo in the header and footer and a matching favicon.
 
 ## Demo limits
 
@@ -22,5 +22,6 @@ This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is 
 - `index.html` — page markup
 - `style.css` — styles
 - `script.js` — build data and all interactions
-- `favicon.svg` — site icon
+- `logo.svg` — VOLTIX logo (emblem and wordmark)
+- `favicon.svg` — site icon (emblem only)
 - `CREDITS.md` — photo and image credits

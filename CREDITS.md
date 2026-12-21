@@ -28,6 +28,10 @@ https://www.pexels.com/license/
 | --- | --- | --- | --- |
 | Home hero | Modern Desktop Setup with Gaming PC and Monitor | Atahan Demir | https://www.pexels.com/photo/modern-desktop-setup-with-gaming-pc-and-monitor-30265371/ |
 
+## Logo
+
+The VOLTIX logo (`logo.svg`) and favicon (`favicon.svg`) are original artwork made for this demo store.
+
 ## Note
 
 Product names, brands, and logos shown in the photos and listings belong to their owners. VOLTIX does not sell, ship, or service PCs.
