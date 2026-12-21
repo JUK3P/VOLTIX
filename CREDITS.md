@@ -7,14 +7,14 @@ Product names, brands, and logos shown in the photos belong to their owners. VOL
 
 | Where it is used | Photo title | Photographer | Source |
 | --- | --- | --- | --- |
-| Home hero | Modern Gaming Setup with Controller and TV | Jakub Zerdzicki | https://www.pexels.com/photo/modern-gaming-setup-with-controller-and-tv-28850990/ |
-| Samsung 65-inch QLED 4K Smart TV | Modern Living Room with Flat Screen TV and Speakers | Mateusz Pielech | https://www.pexels.com/photo/modern-living-room-with-flat-screen-tv-and-speakers-39338468/ |
-| LG 55-inch 4K Smart TV | Black Flat Screen Tv on Brown Wooden Tv Rack | Arina Krasnikova | https://www.pexels.com/photo/black-flat-screen-tv-on-brown-wooden-tv-rack-5755711/ |
-| Sony PlayStation 5 Console | PlayStation 5 with DualSense Controller | Pascal | https://www.pexels.com/photo/playstation-5-with-dualsense-controller-32967534/ |
-| Fantech W7 RGB Gaming Headset | Gaming Black Headphones on Table | Arijit Dey | https://www.pexels.com/photo/gaming-black-headphones-on-table-16168353/ |
-| Sony WH-1000XM4 Wireless Headphones and Deal of the week | Photo of Black Headset in a Dark Room | Alan Quirván | https://www.pexels.com/photo/photo-of-black-headset-in-a-dark-room-14541034/ |
-| Harman Kardon Onyx Studio 8 Speaker | A Harman Kardon Onyx Studio 8 Wireless Speaker | Khang Nguyễn | https://www.pexels.com/photo/a-harman-kardon-onyx-studio-8-wireless-speaker-20802444/ |
-| Apple MacBook Air 13.6-inch (M2) | MacBook on Black Background | Chaitanya Jadhav | https://www.pexels.com/photo/macbook-on-black-background-25839642/ |
-| Dell UltraSharp 27-inch 4K USB-C Monitor | Black Flat Screen Computer Monitor on Black Wooden Desk | Pramod Tiwari | https://www.pexels.com/photo/black-flat-screen-computer-monitor-on-black-wooden-desk-14127564/ |
-| Apple iPhone 14 Pro (256GB) | Sleek Black Smartphone on Minimalist Background | Cemrecan Yurtman | https://www.pexels.com/photo/sleek-black-smartphone-on-minimalist-background-30353222/ |
-| Apple Watch SE (2nd Gen) | A White Smartwatch on Black Surface | freestockpro | https://www.pexels.com/photo/a-white-smartwatch-on-black-surface-12955888/ |
+| Home hero | Modern Desktop Setup with Gaming PC and Monitor | Atahan Demir | https://www.pexels.com/photo/modern-desktop-setup-with-gaming-pc-and-monitor-30265371/ |
+| VOLTIX Spark RTX 5060 | Desktop System Unit with Lighted Computer Fans | Nathan b Caldeira | https://www.pexels.com/photo/desktop-system-unit-with-lighted-computer-fans-6913135/ |
+| VOLTIX Pulse RX 9060 XT | Modern Gaming PC with RGB Lighting on Display | Andrey Matveev | https://www.pexels.com/photo/modern-gaming-pc-with-rgb-lighting-on-display-32973378/ |
+| VOLTIX Drift RTX 5060 | An Illuminated Computer Desktop | Nathan b Caldeira | https://www.pexels.com/photo/an-illuminated-computer-desktop-6913130/ |
+| VOLTIX Vector RTX 5070 (also hero chip) | High-Performance Gaming PC Build Interior View | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-build-interior-view-33644890/ |
+| VOLTIX Nova RX 9070 XT (also Deal of the week) | High-End Gaming PC with RGB Lighting | Andrey Matveev | https://www.pexels.com/photo/high-end-gaming-pc-with-rgb-lighting-33796979/ |
+| VOLTIX Striker RTX 5070 Ti | High-Performance Gaming PC Open Frame Setup | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-open-frame-setup-29177041/ |
+| VOLTIX Rift RTX 5070 | Modern Gaming PC with RGB Lighting | laraargento | https://www.pexels.com/photo/modern-gaming-pc-with-rgb-lighting-39466026/ |
+| VOLTIX Apex RTX 5080 | High-Tech Gaming PC with RGB Lighting | Alexandre P Junior | https://www.pexels.com/photo/high-tech-gaming-pc-with-rgb-lighting-33798620/ |
+| VOLTIX Titan RTX 5090 | High Performance Gaming PC with GeForce RTX | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-with-geforce-rtx-33384272/ |
+| VOLTIX Phantom RTX 5080 | High-Performance Gaming PC with RGB Lighting | Alexandre P Junior | https://www.pexels.com/photo/high-performance-gaming-pc-with-rgb-lighting-33798617/ |
