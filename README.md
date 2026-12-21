@@ -8,14 +8,14 @@ VOLTIX is a demo storefront that lists real prebuilt gaming PCs sold on Newegg, 
 
 - One static page: HTML, CSS, and plain JavaScript. No build step.
 - 12 real prebuilt gaming PCs, 4 from each store: Newegg, Amazon, and Walmart.
-- Prices and "was" prices were checked on December 21, 2026. Each build links to its store listing.
+- Prices, "was" prices, stock, and photos were checked on December 21, 2026. Each build links to its store listing.
+- Each build card, build detail, and top deal uses a product photo loaded from the store's own listing image. The home page photo is from Pexels (see [CREDITS.md](CREDITS.md)).
 - Filter by resolution (1080p, 1440p, 4K) and by store, search, sort, build details, and a cart saved in the browser.
-- Illustrative photos loaded from Pexels (see [CREDITS.md](CREDITS.md)).
 - Midnight blue and black color scheme.
 
 ## Demo limits
 
-This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is not affiliated with Newegg, Amazon, or Walmart. Checkout is not connected to a payment service, so no order is placed and no payment is taken. Prices and stock can change at any time; the price on the store listing applies. Product names, brands, and logos belong to their owners.
+This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is not affiliated with Newegg, Amazon, or Walmart. Checkout is not connected to a payment service, so no order is placed and no payment is taken. To buy a PC, open its build details and click "View at store" to go to the real listing. Prices and stock can change at any time; the price on the store listing applies. Product names, brands, and logos belong to their owners.
 
 ## Files
 
@@ -23,4 +23,4 @@ This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is 
 - `style.css` — styles
 - `script.js` — build data and all interactions
 - `favicon.svg` — site icon
-- `CREDITS.md` — photo credits
+- `CREDITS.md` — photo and image credits

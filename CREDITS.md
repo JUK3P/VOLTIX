@@ -1,22 +1,33 @@
-# Photo credits
+# Photo and image credits
 
-All photos on this demo site are loaded from the Pexels image servers and are used under the free Pexels license:
+## Product photos
+
+The product photos on the build cards, build details, top deal, and cart are loaded from the Newegg, Amazon, and Walmart listings for those PCs. They show the exact PC in each listing and belong to the stores, brands, and manufacturers that made them. VOLTIX is a demo storefront and is not affiliated with any of them. Stores can change listing photos at any time.
+
+| Build | Store | Image source |
+| --- | --- | --- |
+| ABS Cyclone Aqua | Newegg | https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg |
+| Skytech Gaming Azure 3 (Ultra 7 270K Plus) | Walmart | https://i5.walmartimages.com/asr/857aa673-d8d4-4fa5-b4a9-5f07045998a8.50ce77339bd5703570fbca10bc8d9f52.jpeg |
+| Skytech Crystal Gaming PC | Amazon | https://m.media-amazon.com/images/I/6157aXA6KHL._AC_SL1500_.jpg |
+| Thermaltake LCGS Quartz i1460 | Walmart | https://i5.walmartimages.com/asr/f05a365b-1aca-4796-a346-fb2f7e3fd4df.fa0c2e3a7dc97a9c23ef7daef7a74319.jpeg |
+| Thermaltake LCGS NE 5750S-V170S | Newegg | https://c1.neweggimages.com/productimage/nb1280/83-100-175-04.png |
+| KOTIN Value Gaming PC | Amazon | https://m.media-amazon.com/images/I/71FNQ2fcEtL._AC_SL1500_.jpg |
+| Thermaltake LCGS NE i1470-V170S R4 | Newegg | https://c1.neweggimages.com/productimage/nb1280/83-100-156-01.jpg |
+| CyberPowerPC Gamer Xtreme | Amazon | https://m.media-amazon.com/images/I/71o2l6jUyHL._AC_SL1500_.jpg |
+| Skytech Gaming Archangel 5 | Walmart | https://i5.walmartimages.com/asr/efd7cb5d-d53c-4b55-add0-2e4d3bb8e11e.985905abcaec1876898097a4eb307d57.jpeg |
+| KOTIN X3D Ultimate Gaming PC | Amazon | https://m.media-amazon.com/images/I/81MOcNvowuL._AC_SL1500_.jpg |
+| Skytech Gaming Azure 3 (Ryzen 7 7700) | Walmart | https://i5.walmartimages.com/asr/04391498-4cad-48a5-b308-463b73494ca8.d5e2fc3c302714a05413d067b830912d.jpeg |
+| STORMCRAFT PHANTOM | Newegg | https://c1.neweggimages.com/productimage/nb1280/83-420-035-01.jpg |
+
+## Home page photo
+
+The home page hero photo is from Pexels and is used under the free Pexels license:
 https://www.pexels.com/license/
-
-The photos are illustrative. They do not show the exact PCs in the store listings. Product names, brands, and logos shown in the photos belong to their owners. VOLTIX is a demo storefront and is not affiliated with any of these brands, or with Newegg, Amazon, or Walmart.
 
 | Where it is used | Photo title | Photographer | Source |
 | --- | --- | --- | --- |
 | Home hero | Modern Desktop Setup with Gaming PC and Monitor | Atahan Demir | https://www.pexels.com/photo/modern-desktop-setup-with-gaming-pc-and-monitor-30265371/ |
-| Skytech Gaming Azure 3 (also Top deal) | High-Tech Gaming PC with RGB Lighting | Alexandre P Junior | https://www.pexels.com/photo/high-tech-gaming-pc-with-rgb-lighting-33798620/ |
-| ABS Cyclone Aqua | Modern Gaming PC with RGB Lighting on Display | Andrey Matveev | https://www.pexels.com/photo/modern-gaming-pc-with-rgb-lighting-on-display-32973378/ |
-| Skytech Crystal Gaming PC | Modern Gaming PC with RGB Lighting | laraargento | https://www.pexels.com/photo/modern-gaming-pc-with-rgb-lighting-39466026/ |
-| MOGPC Pre-Built Gaming Desktop | An Illuminated Computer Desktop | Nathan b Caldeira | https://www.pexels.com/photo/an-illuminated-computer-desktop-6913130/ |
-| Thermaltake LCGS NE 5750S-V170S | Desktop System Unit with Lighted Computer Fans | Nathan b Caldeira | https://www.pexels.com/photo/desktop-system-unit-with-lighted-computer-fans-6913135/ |
-| KOTIN Value Gaming PC | High-End Gaming PC with RGB Lighting | Andrey Matveev | https://www.pexels.com/photo/high-end-gaming-pc-with-rgb-lighting-33796979/ |
-| Thermaltake LCGS NE i1470-V170S R4 | High-Performance Gaming PC Build Interior View | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-build-interior-view-33644890/ |
-| CyberPowerPC Gamer Xtreme | High-Performance Gaming PC Open Frame Setup | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-open-frame-setup-29177041/ |
-| Skytech Gaming Archangel 5 | High-Performance Gaming PC with LED Cooling | Muhammad Faheem Hayat | https://www.pexels.com/photo/high-performance-gaming-pc-with-led-cooling-38181602/ |
-| KOTIN X3D Ultimate Gaming PC | High-Performance Gaming PC with RGB Lighting | Nihongraphy | https://www.pexels.com/photo/high-performance-gaming-pc-with-rgb-lighting-40566345/ |
-| Skytech Gaming Azure (Ryzen 7) | High-Performance Gaming PC with RGB Lighting | Alexandre P Junior | https://www.pexels.com/photo/high-performance-gaming-pc-with-rgb-lighting-33798617/ |
-| STORMCRAFT PHANTOM | High Performance Gaming PC with GeForce RTX | Andrey Matveev | https://www.pexels.com/photo/high-performance-gaming-pc-with-geforce-rtx-33384272/ |
+
+## Note
+
+Product names, brands, and logos shown in the photos and listings belong to their owners. VOLTIX does not sell, ship, or service PCs.
