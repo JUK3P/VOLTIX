@@ -1,37 +1,13 @@
 // =====================================
 // VOLTIX — PREBUILT GAMING PC CATALOG
 // Real builds from Newegg, Amazon, and Walmart
-// Prices and stock checked December 21, 2026
+// Prices, stock, and photos checked December 21, 2026
 // =====================================
 
 const PRICE_CHECKED = "December 21, 2026";
 const PRICE_CHECKED_SHORT = "Dec 21, 2026";
 
 const PRODUCTS = [
-    {
-        id: "azure-3-ultra7",
-        name: "Skytech Gaming Azure 3",
-        gpuShort: "RTX 5060 Ti",
-        gpu: "GeForce RTX 5060 Ti 8GB GDDR7",
-        category: "1440p",
-        price: 1399.00,
-        wasPrice: 1999.99,
-        retailer: "Walmart",
-        seller: "Walmart.com",
-        specLine: "Core Ultra 7 270K Plus · RTX 5060 Ti · 32GB",
-        desc: "A strong 1440p pick with a fast Intel CPU, 32GB of DDR5, and a 1TB Gen4 drive. Walmart lists $1,999.99 before this rollback.",
-        features: [
-            "Intel Core Ultra 7 270K Plus (up to 5.4GHz)",
-            "GeForce RTX 5060 Ti 8GB GDDR7",
-            "32GB DDR5-6000",
-            "1TB Gen4 NVMe SSD",
-            "850W 80+ Gold ATX 3 PSU"
-        ],
-        img: "https://images.pexels.com/photos/33798620/pexels-photo-33798620.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "GeForce RTX graphics card inside a gaming PC with white and blue RGB lighting",
-        imgPos: "50% 45%",
-        url: "https://www.walmart.com/ip/Skytech-Gaming-Azure-3-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5060-Ti-8GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-850W-GOLD-ATX-3-PSU/20221119536"
-    },
     {
         id: "abs-cyclone-aqua",
         name: "ABS Cyclone Aqua",
@@ -51,9 +27,32 @@ const PRODUCTS = [
             "1TB PCIe 4.0 NVMe SSD",
             "ABS AC 95-B air cooler · 650W 80+ Gold PSU · Windows 11 Home"
         ],
-        img: "https://images.pexels.com/photos/32973378/pexels-photo-32973378.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC with a glass side panel showing RGB lighting",
+        img: "https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg",
+        alt: "Black ABS Cyclone Aqua gaming PC tower with a glass side panel and blue and purple RGB fans",
         url: "https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-pc-geforce-rtx-5060-intel-core-i5-14400f-32gb-ddr4-1tb-nvme-ssd-c1a45n56r5/p/N82E16883362066"
+    },
+    {
+        id: "azure-3-ultra7",
+        name: "Skytech Gaming Azure 3 (Ultra 7 270K Plus)",
+        gpuShort: "RTX 5060 Ti",
+        gpu: "GeForce RTX 5060 Ti 8GB GDDR7",
+        category: "1440p",
+        price: 1999.99,
+        wasPrice: null,
+        retailer: "Walmart",
+        seller: "Walmart.com",
+        specLine: "Core Ultra 7 270K Plus · RTX 5060 Ti · 32GB",
+        desc: "A strong 1440p pick with a fast Intel CPU, a 360mm liquid cooler, 32GB of DDR5, and a 1TB Gen4 drive. Sold and shipped by Walmart.com.",
+        features: [
+            "Intel Core Ultra 7 270K Plus (up to 5.4GHz)",
+            "GeForce RTX 5060 Ti 8GB GDDR7",
+            "32GB DDR5-6000",
+            "1TB Gen4 NVMe SSD",
+            "360mm ARGB AIO cooler · 850W 80+ Gold ATX 3 PSU · Windows 11"
+        ],
+        img: "https://i5.walmartimages.com/asr/857aa673-d8d4-4fa5-b4a9-5f07045998a8.50ce77339bd5703570fbca10bc8d9f52.jpeg",
+        alt: "White Skytech Azure 3 gaming PC tower with a glass side panel, liquid cooler, and multicolor RGB fans",
+        url: "https://www.walmart.com/ip/Skytech-Gaming-Azure-3-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5060-Ti-8GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-850W-GOLD-ATX-3-PSU/20221119536"
     },
     {
         id: "skytech-crystal",
@@ -74,33 +73,32 @@ const PRODUCTS = [
             "1TB NVMe M.2 SSD",
             "650W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/39466026/pexels-photo-39466026.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Gaming PC interior lit by purple and blue RGB fans",
+        img: "https://m.media-amazon.com/images/I/6157aXA6KHL._AC_SL1500_.jpg",
+        alt: "Black Skytech Crystal gaming PC tower with glass panels and rainbow RGB fans",
         url: "https://www.amazon.com/dp/B0G2RDTD1Y"
     },
     {
-        id: "mogpc-5700x",
-        name: "MOGPC Pre-Built Gaming Desktop",
-        gpuShort: "RTX 3050",
-        gpu: "GeForce RTX 3050 6GB",
+        id: "quartz-i1460",
+        name: "Thermaltake LCGS Quartz i1460",
+        gpuShort: "RTX 5060",
+        gpu: "GeForce RTX 5060 8GB",
         category: "1080p",
-        price: 869.99,
-        wasPrice: 929.99,
+        price: 1249.99,
+        wasPrice: null,
         retailer: "Walmart",
-        seller: "MOGPC Official Store",
-        specLine: "Ryzen 7 5700X · RTX 3050 · 16GB",
-        desc: "The lowest-priced PC in the lineup. A good entry point for 1080p games on a budget.",
+        seller: "Newegg Inc.",
+        specLine: "Core i5-14400F · RTX 5060 · 16GB",
+        desc: "A white 1080p tower with 16GB of RGB DDR4 and a 1TB NVMe drive. Sold by Newegg Inc. and fulfilled by Walmart.",
         features: [
-            "AMD Ryzen 7 5700X",
-            "GeForce RTX 3050 6GB",
-            "16GB DDR4-3200",
-            "512GB NVMe SSD",
-            "Windows 11"
+            "Intel Core i5-14400F",
+            "GeForce RTX 5060 8GB",
+            "16GB DDR4-3600 RGB ToughRam",
+            "1TB NVMe M.2 SSD",
+            "Wi-Fi · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/6913130/pexels-photo-6913130.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Compact gaming PC tower with a glass panel and glowing RGB fans",
-        imgPos: "50% 45%",
-        url: "https://www.walmart.com/ip/Pre-Built-Gaming-Desktop-PC-Ryzen-7-5700X-RTX-3050-512GB-16GB-RAM-Windows-11/21010865105"
+        img: "https://i5.walmartimages.com/asr/f05a365b-1aca-4796-a346-fb2f7e3fd4df.fa0c2e3a7dc97a9c23ef7daef7a74319.jpeg",
+        alt: "White Thermaltake LCGS Quartz i1460 gaming tower with a glass side panel and RGB fans",
+        url: "https://www.walmart.com/ip/Thermaltake-LCGS-Quartz-i1460-Gaming-Desktop-Intel-Core-i5-14400F-ToughRam-DDR4-3600Mhz-16GB-RGB-Memory-NVIDIA-GeForce-RTX-5060-1TB-NVMe-M-2-WiFi-Win/17788553321"
     },
     {
         id: "thermaltake-5750s",
@@ -113,16 +111,16 @@ const PRODUCTS = [
         retailer: "Newegg",
         seller: "Newegg",
         specLine: "Ryzen 7 5700 · RTX 3050 · 16GB",
-        desc: "A budget 1080p tower with a 1TB drive and a roomy air cooler. Sold and shipped by Newegg.",
+        desc: "A budget 1080p tower in a white case with a 1TB drive and Wi-Fi. Sold and shipped by Newegg.",
         features: [
             "AMD Ryzen 7 5700",
             "GeForce RTX 3050 6GB GDDR6",
             "16GB DDR4-3200",
             "1TB NVMe SSD",
-            "ARGB tower air cooler · 650W PSU · Windows 11"
+            "ARGB tower air cooler · 650W PSU · Wi-Fi · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/6913135/pexels-photo-6913135.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC tower with glowing blue and purple RGB fans behind a glass side panel",
+        img: "https://c1.neweggimages.com/productimage/nb1280/83-100-175-04.png",
+        alt: "White Thermaltake LCGS NE 5750S gaming tower with a glass side panel and RGB fans",
         url: "https://www.newegg.com/p/N82E16883100175"
     },
     {
@@ -144,8 +142,8 @@ const PRODUCTS = [
             "1TB SSD",
             "650W 80+ Gold PSU · Windows 11 Home"
         ],
-        img: "https://images.pexels.com/photos/33796979/pexels-photo-33796979.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC with RGB lighting shining through a glass side panel",
+        img: "https://m.media-amazon.com/images/I/71FNQ2fcEtL._AC_SL1500_.jpg",
+        alt: "Black KOTIN Value gaming PC tower with a mesh front and blue and purple RGB fans",
         url: "https://www.amazon.com/dp/B0HP587Q4L"
     },
     {
@@ -159,7 +157,7 @@ const PRODUCTS = [
         retailer: "Newegg",
         seller: "Newegg",
         specLine: "Core i5-14400F · RTX 5070 · 32GB",
-        desc: "A 1440p build with 12GB of video memory and an 850W Gold power supply. Newegg lists $1,999.99 before this sale.",
+        desc: "A 1440p build in a white case with 12GB of video memory and an 850W Gold power supply. Newegg lists $1,999.99 before this sale.",
         features: [
             "Intel Core i5-14400F",
             "GeForce RTX 5070 12GB GDDR7",
@@ -167,8 +165,8 @@ const PRODUCTS = [
             "1TB NVMe SSD",
             "ARGB tower air cooler · 850W 80+ Gold ATX 3.0 PSU · Windows 11 Home"
         ],
-        img: "https://images.pexels.com/photos/33644890/pexels-photo-33644890.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Black gaming PC tower with a glass side panel and cool blue RGB lighting",
+        img: "https://c1.neweggimages.com/productimage/nb1280/83-100-156-01.jpg",
+        alt: "White Thermaltake LCGS NE i1470 gaming tower with a glass side panel and pink and white RGB fans",
         url: "https://www.newegg.com/thermaltake-gaming-desktop-pc-geforce-rtx-5070-intel-core-i5-14400f-32gb-ddr4-1tb-nvme-ssd/p/N82E16883100156"
     },
     {
@@ -190,8 +188,8 @@ const PRODUCTS = [
             "1TB PCIe 4.0 SSD",
             "Windows 11 Home"
         ],
-        img: "https://images.pexels.com/photos/29177041/pexels-photo-29177041.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Gaming PC tower with a glass side panel showing a liquid cooler and white-blue lighting",
+        img: "https://m.media-amazon.com/images/I/71o2l6jUyHL._AC_SL1500_.jpg",
+        alt: "Black CyberPowerPC Gamer Xtreme tower with RGB fans, shown with a keyboard and mouse",
         url: "https://www.amazon.com/dp/B0DXVFWSS7"
     },
     {
@@ -205,16 +203,16 @@ const PRODUCTS = [
         retailer: "Walmart",
         seller: "Walmart.com",
         specLine: "Core Ultra 7 270K Plus · RTX 5070 · 32GB",
-        desc: "A strong 1440p tower with 32GB of fast DDR5 and a 1TB Gen4 drive. Sold by Walmart.com.",
+        desc: "A strong 1440p tower in a white case with a 360mm liquid cooler, 32GB of fast DDR5, and a 1TB Gen4 drive. Sold and shipped by Walmart.com.",
         features: [
             "Intel Core Ultra 7 270K Plus (up to 5.4GHz)",
             "GeForce RTX 5070 12GB GDDR7",
             "32GB DDR5-6000",
             "1TB Gen4 NVMe SSD",
-            "750W 80+ Gold PSU"
+            "360mm ARGB AIO cooler · 750W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/38181602/pexels-photo-38181602.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Glass-panel gaming PC with white and blue RGB fans and a GeForce RTX graphics card on a shop desk",
+        img: "https://i5.walmartimages.com/asr/efd7cb5d-d53c-4b55-add0-2e4d3bb8e11e.985905abcaec1876898097a4eb307d57.jpeg",
+        alt: "White Skytech Archangel 5 gaming PC tower with a glass side panel, liquid cooler, and RGB fans",
         url: "https://www.walmart.com/ip/Skytech-Gaming-Archangel-5-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5070-12GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-750W-GOLD-PSU-360/20231808976"
     },
     {
@@ -228,40 +226,39 @@ const PRODUCTS = [
         retailer: "Amazon",
         seller: null,
         specLine: "Ryzen 7 9800X3D · RTX 5070 · 32GB",
-        desc: "Built around the 9800X3D, one of the fastest gaming CPUs. A high-frame-rate 1440p pick with a 1TB NVMe drive.",
+        desc: "Built around the 9800X3D, one of the fastest gaming CPUs. A high-frame-rate 1440p pick with an 11.3-inch smart display and a 360mm liquid cooler.",
         features: [
             "AMD Ryzen 7 9800X3D",
             "GeForce RTX 5070 12GB",
-            "32GB DDR5 (2 × 16GB)",
-            "1TB PCIe 4.0 NVMe SSD",
-            "850W 80+ Gold PSU · Windows 11 Home"
+            "32GB DDR5",
+            "1TB NVMe SSD",
+            "11.3-inch smart display · 360mm liquid cooler · 850W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/40566345/pexels-photo-40566345.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "Gaming PC interior with white and purple RGB fans, liquid cooling, and a GeForce RTX graphics card",
-        url: "https://www.amazon.com/dp/B0H14YTD1G"
+        img: "https://m.media-amazon.com/images/I/81MOcNvowuL._AC_SL1500_.jpg",
+        alt: "Black KOTIN X3D Ultimate gaming tower with a glass side panel, RGB fans, and an LCD screen with temperature readings",
+        url: "https://www.amazon.com/dp/B0H55PPW4K"
     },
     {
         id: "skytech-azure-r7",
-        name: "Skytech Gaming Azure (Ryzen 7)",
+        name: "Skytech Gaming Azure 3 (Ryzen 7 7700)",
         gpuShort: "RTX 5060",
         gpu: "GeForce RTX 5060 8GB",
         category: "1080p",
-        price: 1699.99,
+        price: 1779.99,
         wasPrice: null,
         retailer: "Walmart",
         seller: "Skytech",
         specLine: "Ryzen 7 7700 · RTX 5060 · 32GB",
-        desc: "A Ryzen 7 build with 32GB of DDR5 and a 1TB Gen4 drive. Sold by Skytech on Walmart.",
+        desc: "A black Ryzen 7 tower with 32GB of DDR5 and a 1TB Gen4 drive. Sold by Skytech on Walmart.",
         features: [
             "AMD Ryzen 7 7700",
             "GeForce RTX 5060 8GB",
             "32GB DDR5-6000",
             "1TB Gen4 NVMe SSD",
-            "Windows 11"
+            "650W 80+ Gold PSU · Wi-Fi · Windows 11"
         ],
-        img: "https://images.pexels.com/photos/33798617/pexels-photo-33798617.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "White and blue RGB liquid cooler inside a gaming PC",
-        imgPos: "50% 45%",
+        img: "https://i5.walmartimages.com/asr/04391498-4cad-48a5-b308-463b73494ca8.d5e2fc3c302714a05413d067b830912d.jpeg",
+        alt: "Black Skytech Azure 3 gaming tower with a glass side panel and blue and purple RGB fans",
         url: "https://www.walmart.com/ip/Skytech-Azure-Gaming-PC-Desktop-AMD-Ryzen-7-7700-NVIDIA-GeForce-RTX-5060-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-Windows-11/17458305899"
     },
     {
@@ -283,8 +280,8 @@ const PRODUCTS = [
             "2TB Gen4 NVMe SSD",
             "360mm AIO liquid cooler · 850W 80+ Gold PSU · Windows 11 Home"
         ],
-        img: "https://images.pexels.com/photos/33384272/pexels-photo-33384272.jpeg?auto=compress&cs=tinysrgb&w=1000",
-        alt: "GeForce RTX graphics card and liquid cooling inside a gaming PC with bright RGB fans",
+        img: "https://c1.neweggimages.com/productimage/nb1280/83-420-035-01.jpg",
+        alt: "Black STORMCRAFT PHANTOM gaming tower with a glass side panel, teal RGB fans, and an LCD screen",
         url: "https://www.newegg.com/stormcraft-gaming-desktop-pc-geforce-rtx-5080-intel-core-ultra-7-265f-32gb-ddr5-2tb-ssd-phantom/p/N82E16883420035"
     }
 ];
@@ -449,13 +446,12 @@ function productCardHTML(p) {
         ? '<span class="product-save">Save ' + formatSave(p.wasPrice - p.price) + "</span>"
         : "";
     const oldPrice = p.wasPrice ? "<s>" + formatMoney(p.wasPrice) + "</s>" : "";
-    const pos = p.imgPos ? ' style="object-position:' + p.imgPos + '"' : "";
 
     return (
         '<article class="product-card">' +
             '<div class="product-media">' +
                 '<button type="button" class="product-media-btn" data-open="' + p.id + '" aria-label="View details for ' + p.name + '">' +
-                    '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy"' + pos + ">" +
+                    '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy">' +
                 "</button>" +
                 '<span class="product-badge is-store">' + p.retailer + "</span>" +
                 saveBadge +
@@ -554,7 +550,7 @@ function updateCartUI() {
                 '<img src="' + p.img + '" alt="">' +
                 '<div class="cart-item-info">' +
                     '<p class="cart-item-name">' + p.name + "</p>" +
-                    '<p class="cart-item-unit">' + formatMoney(p.price) + " each · " + p.retailer + "</p>" +
+                    '<p class="cart-item-unit">' + p.retailer + " · Price checked " + PRICE_CHECKED_SHORT + "</p>" +
                     '<div class="qty-control qty-small">' +
                         '<button type="button" data-cart-dec="' + p.id + '" aria-label="Decrease quantity for ' + p.name + '">−</button>' +
                         "<span>" + qty + "</span>" +
@@ -675,7 +671,6 @@ function openProduct(id) {
 
     modalImg.src = p.img;
     modalImg.alt = p.alt;
-    modalImg.style.objectPosition = p.imgPos || "";
 
     modalCategory.textContent = p.category + " build";
     modalTitle.textContent = p.name;
@@ -825,7 +820,7 @@ cartItemsEl.addEventListener("click", function (event) {
 
 $("checkout-btn").addEventListener("click", function () {
     checkoutNoticeEl.textContent =
-        "This is a demo store. Checkout is not connected to a payment system, so no order was placed.";
+        "This is a demo store. Checkout is not connected to a payment system, so no order was placed. To buy a PC, open its build details and click View at store.";
     checkoutNoticeEl.hidden = false;
     checkoutNoticeEl.focus();
 });
