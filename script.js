@@ -50,7 +50,7 @@ const PRODUCTS = [
             "1TB Gen4 NVMe SSD",
             "360mm ARGB AIO cooler · 850W 80+ Gold ATX 3 PSU · Windows 11"
         ],
-        img: "https://i5.walmartimages.com/asr/857aa673-d8d4-4fa5-b4a9-5f07045998a8.50ce77339bd5703570fbca10bc8d9f52.jpeg",
+        img: "images/products/azure-3-ultra7.jpg",
         alt: "White Skytech Azure 3 gaming PC tower with a glass side panel, liquid cooler, and multicolor RGB fans",
         url: "https://www.walmart.com/ip/Skytech-Gaming-Azure-3-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5060-Ti-8GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-850W-GOLD-ATX-3-PSU/20221119536"
     },
@@ -73,7 +73,7 @@ const PRODUCTS = [
             "1TB NVMe M.2 SSD",
             "650W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://m.media-amazon.com/images/I/6157aXA6KHL._AC_SL1500_.jpg",
+        img: "images/products/skytech-crystal.jpg",
         alt: "Black Skytech Crystal gaming PC tower with glass panels and rainbow RGB fans",
         url: "https://www.amazon.com/dp/B0G2RDTD1Y"
     },
@@ -96,7 +96,7 @@ const PRODUCTS = [
             "1TB NVMe M.2 SSD",
             "Wi-Fi · Windows 11"
         ],
-        img: "https://i5.walmartimages.com/asr/f05a365b-1aca-4796-a346-fb2f7e3fd4df.fa0c2e3a7dc97a9c23ef7daef7a74319.jpeg",
+        img: "images/products/quartz-i1460.jpg",
         alt: "White Thermaltake LCGS Quartz i1460 gaming tower with a glass side panel and RGB fans",
         url: "https://www.walmart.com/ip/Thermaltake-LCGS-Quartz-i1460-Gaming-Desktop-Intel-Core-i5-14400F-ToughRam-DDR4-3600Mhz-16GB-RGB-Memory-NVIDIA-GeForce-RTX-5060-1TB-NVMe-M-2-WiFi-Win/17788553321"
     },
@@ -142,7 +142,7 @@ const PRODUCTS = [
             "1TB SSD",
             "650W 80+ Gold PSU · Windows 11 Home"
         ],
-        img: "https://m.media-amazon.com/images/I/71FNQ2fcEtL._AC_SL1500_.jpg",
+        img: "images/products/kotin-value.jpg",
         alt: "Black KOTIN Value gaming PC tower with a mesh front and blue and purple RGB fans",
         url: "https://www.amazon.com/dp/B0HP587Q4L"
     },
@@ -188,7 +188,7 @@ const PRODUCTS = [
             "1TB PCIe 4.0 SSD",
             "Windows 11 Home"
         ],
-        img: "https://m.media-amazon.com/images/I/71o2l6jUyHL._AC_SL1500_.jpg",
+        img: "images/products/cyberpowerpc-gxi.jpg",
         alt: "Black CyberPowerPC Gamer Xtreme tower with RGB fans, shown with a keyboard and mouse",
         url: "https://www.amazon.com/dp/B0DXVFWSS7"
     },
@@ -211,7 +211,7 @@ const PRODUCTS = [
             "1TB Gen4 NVMe SSD",
             "360mm ARGB AIO cooler · 750W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://i5.walmartimages.com/asr/efd7cb5d-d53c-4b55-add0-2e4d3bb8e11e.985905abcaec1876898097a4eb307d57.jpeg",
+        img: "images/products/archangel-5.jpg",
         alt: "White Skytech Archangel 5 gaming PC tower with a glass side panel, liquid cooler, and RGB fans",
         url: "https://www.walmart.com/ip/Skytech-Gaming-Archangel-5-Gaming-PC-Intel-Ultra-7-270K-PLUS-5-4GHz-NVIDIA-RTX-5070-12GB-VRAM-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-6000-750W-GOLD-PSU-360/20231808976"
     },
@@ -234,7 +234,7 @@ const PRODUCTS = [
             "1TB NVMe SSD",
             "11.3-inch smart display · 360mm liquid cooler · 850W 80+ Gold PSU · Windows 11"
         ],
-        img: "https://m.media-amazon.com/images/I/81MOcNvowuL._AC_SL1500_.jpg",
+        img: "images/products/kotin-x3d.jpg",
         alt: "Black KOTIN X3D Ultimate gaming tower with a glass side panel, RGB fans, and an LCD screen with temperature readings",
         url: "https://www.amazon.com/dp/B0H55PPW4K"
     },
@@ -257,7 +257,7 @@ const PRODUCTS = [
             "1TB Gen4 NVMe SSD",
             "650W 80+ Gold PSU · Wi-Fi · Windows 11"
         ],
-        img: "https://i5.walmartimages.com/asr/04391498-4cad-48a5-b308-463b73494ca8.d5e2fc3c302714a05413d067b830912d.jpeg",
+        img: "images/products/skytech-azure-r7.jpg",
         alt: "Black Skytech Azure 3 gaming tower with a glass side panel and blue and purple RGB fans",
         url: "https://www.walmart.com/ip/Skytech-Azure-Gaming-PC-Desktop-AMD-Ryzen-7-7700-NVIDIA-GeForce-RTX-5060-1TB-Gen4-NVMe-SSD-32GB-DDR5-RAM-Windows-11/17458305899"
     },
@@ -441,44 +441,65 @@ function getVisibleProducts() {
     return list;
 }
 
-function productCardHTML(p) {
+function productCardHTML(p, index, featured) {
     const saveBadge = p.wasPrice
         ? '<span class="product-save">Save ' + formatSave(p.wasPrice - p.price) + "</span>"
         : "";
     const oldPrice = p.wasPrice ? "<s>" + formatMoney(p.wasPrice) + "</s>" : "";
+    const number = String(index + 1).padStart(2, "0");
+    const cardClass = "product-card" + (featured ? " is-featured" : "");
+    const blurb = featured
+        ? '<p class="product-blurb">' + p.desc + "</p>"
+        : "";
 
     return (
-        '<article class="product-card">' +
+        '<article class="' + cardClass + '" data-retailer="' + p.retailer + '">' +
             '<div class="product-media">' +
+                '<span class="product-index" aria-hidden="true">' + number + "</span>" +
                 '<button type="button" class="product-media-btn" data-open="' + p.id + '" aria-label="View details for ' + p.name + '">' +
-                    '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy">' +
+                    '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy" decoding="async">' +
                 "</button>" +
-                '<span class="product-badge is-store">' + p.retailer + "</span>" +
-                saveBadge +
+                '<div class="product-flags">' +
+                    '<span class="product-badge is-store">' + p.retailer + "</span>" +
+                    saveBadge +
+                "</div>" +
             "</div>" +
             '<div class="product-info">' +
                 '<div class="product-meta">' +
-                    '<span class="product-brand">' + p.gpuShort + "</span>" +
                     '<span class="product-cat">' + p.category + "</span>" +
+                    '<span class="product-brand">' + p.gpuShort + "</span>" +
                 "</div>" +
                 '<h3 class="product-name">' +
                     '<button type="button" data-open="' + p.id + '">' + p.name + "</button>" +
                 "</h3>" +
                 '<p class="product-spec">' + p.specLine + "</p>" +
-                '<p class="product-store">' + p.retailer + " · Checked " + PRICE_CHECKED_SHORT + "</p>" +
+                blurb +
+                '<p class="product-store">' + p.retailer + " · Price checked " + PRICE_CHECKED_SHORT + "</p>" +
                 '<div class="product-foot">' +
                     '<p class="price">' + oldPrice + "<strong>" + formatMoney(p.price) + "</strong></p>" +
-                    '<button type="button" class="add-btn" data-add="' + p.id + '" aria-label="Add ' + p.name + ' to cart">Add to cart</button>' +
+                    '<button type="button" class="add-btn" data-add="' + p.id + '" aria-label="Add ' + p.name + ' to cart"><span>Add to cart</span><span class="add-btn-icon" aria-hidden="true">+</span></button>' +
                 "</div>" +
             "</div>" +
         "</article>"
     );
 }
 
+function getFeaturedIndexes(count) {
+    // Pick featured cards so every row of the three-column grid stays full.
+    if (count === 12) return [0, 5, 10];
+    if (count > 1 && count % 3 === 2) return [0];
+    if (count > 1 && count % 3 === 1) return [0, 2];
+    return [];
+}
+
 function renderProducts() {
     const list = getVisibleProducts();
+    const featuredIndexes = getFeaturedIndexes(list.length);
 
-    gridEl.innerHTML = list.map(productCardHTML).join("");
+    gridEl.innerHTML = list.map(function (p, index) {
+        return productCardHTML(p, index, featuredIndexes.indexOf(index) !== -1);
+    }).join("");
+    gridEl.classList.toggle("is-single", list.length === 1);
     resultsCountEl.textContent =
         "Showing " + list.length + (list.length === 1 ? " build" : " builds");
 

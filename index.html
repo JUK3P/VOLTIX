@@ -6,32 +6,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>VOLTIX | Prebuilt Gaming PCs from Newegg, Amazon, and Walmart</title>
-    <meta name="description" content="VOLTIX is a demo storefront that lists real prebuilt gaming PCs sold on Newegg, Amazon, and Walmart, with specs and prices checked on December 21, 2026.">
-    <meta name="theme-color" content="#04060D">
+    <meta name="description" content="VOLTIX is a demo storefront that lists 12 real prebuilt gaming PCs sold on Newegg, Amazon, and Walmart, with specs and prices checked on December 21, 2026.">
+    <meta name="theme-color" content="#F3F5F8">
 
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=6">
-    <script src="script.js?v=5" defer></script>
+    <link rel="stylesheet" href="style.css?v=7">
+    <script src="script.js?v=7" defer></script>
 </head>
 
 <body>
 
+    <a class="skip-link" href="#shop">Skip to the lineup</a>
+
     <div class="promo-bar">
-        <p>Real listings from Newegg, Amazon, and Walmart <span>·</span> Prices checked December 21, 2026 <span>·</span> Demo store</p>
+        <div class="container promo-inner">
+            <p><span class="pulse-dot" aria-hidden="true"></span>Real listings from Newegg, Amazon &amp; Walmart</p>
+            <p class="promo-meta">Prices checked Dec 21, 2026 <span aria-hidden="true">·</span> Demo store</p>
+        </div>
     </div>
 
     <!-- HEADER -->
     <header class="site-header" id="top">
-
         <div class="container header-inner">
-
             <a href="#top" class="brand" aria-label="VOLTIX home">
-                <img class="brand-logo" src="logo.svg" alt="VOLTIX" width="164" height="38">
+                <span class="brand-emblem" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M19.4 2.5 5.5 18.2h8.4L11 29.5l14.6-17.1h-8.8z"/></svg>
+                </span>
+                <span class="brand-word">VOLTIX</span>
             </a>
 
             <nav class="main-nav" id="main-nav" aria-label="Main navigation">
@@ -40,6 +46,7 @@
                 <a href="#deal">Top deal</a>
                 <a href="#why">How it works</a>
                 <a href="#faq">FAQ</a>
+                <a href="#shop" class="nav-mobile-cta">Shop all 12 builds <span aria-hidden="true">→</span></a>
             </nav>
 
             <div class="header-actions">
@@ -49,132 +56,155 @@
                         <circle cx="17" cy="20" r="1.4"/>
                         <path d="M3 3h2.2l2.3 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.3L21 7H6"/>
                     </svg>
+                    <span class="cart-button-label">Cart</span>
                     <span class="cart-count is-zero" id="cart-count">0</span>
                 </button>
 
-                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                    <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+                </button>
             </div>
-
         </div>
-
     </header>
-
 
     <main>
 
         <!-- HERO -->
         <section class="hero" id="home">
             <div class="container hero-grid">
-
                 <div class="hero-copy">
-                    <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Prebuilt gaming PCs · Newegg · Amazon · Walmart</span>
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Prebuilt gaming PCs · 3 trusted stores</p>
 
-                    <h1>Prebuilt gaming PCs. <span>Real store prices.</span></h1>
+                    <h1>Real rigs.<br><span class="grad-text">Real prices.</span></h1>
 
                     <p class="hero-text">
-                        Browse 12 real prebuilt gaming PCs sold on Newegg,
-                        Amazon, and Walmart. Every price was checked on
-                        December 21, 2026. Pick a build, read the specs,
-                        and open the store listing.
+                        Twelve prebuilt gaming PCs from Newegg, Amazon, and Walmart,
+                        in one sharp lineup. Real specs, real listing photos, and
+                        prices checked on December 21, 2026.
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#shop" class="btn btn-primary">Shop gaming PCs</a>
+                        <a href="#shop" class="btn btn-primary">Shop the lineup <span aria-hidden="true">→</span></a>
                         <a href="#tiers" class="btn btn-ghost">Compare tiers</a>
                     </div>
 
-                    <ul class="hero-points">
-                        <li>Real store listings</li>
-                        <li>Prices checked Dec 21, 2026</li>
-                        <li>Demo store — no payment taken</li>
-                    </ul>
+                    <dl class="hero-stats">
+                        <div><dt>Builds</dt><dd>12</dd></div>
+                        <div><dt>Stores</dt><dd>3</dd></div>
+                        <div><dt>Tiers</dt><dd>1080p–4K</dd></div>
+                        <div><dt>Checked</dt><dd>12.21.26</dd></div>
+                    </dl>
                 </div>
 
-                <div class="hero-media">
-                    <img src="hero-abs-cyclone.jpg"
-                         alt="Gaming desk setup with the ABS Cyclone Aqua: a black tower with a glass side panel and blue and purple RGB fans, a curved monitor, keyboard, mouse, and headset in a midnight-blue lit room"
-                         width="1248" height="832">
+                <div class="hero-showcase">
+                    <figure class="hero-visual">
+                        <img src="images/hero-gaming-setup.jpg"
+                             alt="Real gaming desk setup: a black tower with glowing orange fans beside a monitor, keyboard and headset in a dark room"
+                             width="1800" height="1200" fetchpriority="high" decoding="async">
+                        <span class="hero-visual-tag"><i aria-hidden="true"></i> Editorial photo · Real gaming setup</span>
+                        <figcaption>Setup inspiration — not a photo of a specific listed build.</figcaption>
+                    </figure>
 
-                    <button class="hero-chip" type="button" data-open="abs-cyclone-aqua" aria-label="View ABS Cyclone Aqua">
-                        <span class="hero-chip-label">Top deal · Newegg</span>
-                        <strong>ABS Cyclone Aqua</strong>
-                        <span class="hero-chip-price">$1,249.99 · was $1,599.99</span>
+                    <button class="hero-deal" type="button" data-open="abs-cyclone-aqua" aria-label="View the ABS Cyclone Aqua top deal">
+                        <span class="hero-deal-mark" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5h5.2L8.5 22l9-12h-5.2z"/></svg>
+                        </span>
+                        <span class="hero-deal-copy">
+                            <small>Top deal · Newegg</small>
+                            <strong>ABS Cyclone Aqua</strong>
+                            <span>$1,249.99 <s>$1,599.99</s></span>
+                        </span>
+                        <span class="hero-deal-arrow" aria-hidden="true">↗</span>
                     </button>
                 </div>
-
             </div>
         </section>
 
+        <!-- TICKER -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Newegg <i>✦</i> Amazon <i>✦</i> Walmart <i>✦</i> 1080p <i>✦</i> 1440p <i>✦</i> 4K Ultra <i>✦</i> Prices checked 12.21.2026 <i>✦</i> Demo storefront <i>✦</i></span>
+                <span>Newegg <i>✦</i> Amazon <i>✦</i> Walmart <i>✦</i> 1080p <i>✦</i> 1440p <i>✦</i> 4K Ultra <i>✦</i> Prices checked 12.21.2026 <i>✦</i> Demo storefront <i>✦</i></span>
+            </div>
+        </div>
 
         <!-- TIERS -->
-        <section class="categories" id="tiers" aria-label="Shop by resolution">
+        <section class="tiers" id="tiers" aria-label="Shop by resolution">
             <div class="container">
-
                 <div class="section-head">
-                    <span class="eyebrow">Shop by resolution</span>
-                    <h2>Pick the tier that fits your screen.</h2>
-                    <p>From budget 1080p gaming to 4K Ultra, filter the lineup by the resolution you play at.</p>
+                    <div>
+                        <span class="eyebrow">01 / Shop by resolution</span>
+                        <h2>Pick your <em>frame rate.</em></h2>
+                    </div>
+                    <p class="section-aside">
+                        Start with the screen you play on. Each tier jumps straight to the
+                        real builds at real stores that fit it best.
+                    </p>
                 </div>
 
-                <div class="category-grid">
-
-                    <button class="category-card" type="button" data-category="1080p">
-                        <span class="category-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-                        </span>
-                        <span class="category-name">1080p</span>
-                        <span class="category-meta">High-FPS esports and everyday play</span>
-                        <span class="category-start">From $899.99</span>
+                <div class="tier-grid">
+                    <button class="tier-card tier-card-light" type="button" data-category="1080p" aria-label="Shop 1080p gaming PCs">
+                        <span class="tier-top"><span class="tier-num">01</span><span class="tier-arrow" aria-hidden="true">↗</span></span>
+                        <span class="tier-name">1080p</span>
+                        <span class="tier-desc">High-FPS esports and everyday play.</span>
+                        <span class="tier-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <span class="tier-foot"><span>From</span><strong>$899.99</strong></span>
                     </button>
 
-                    <button class="category-card" type="button" data-category="1440p">
-                        <span class="category-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5h5.2L8.5 22l8.5-12h-5.2L13 2Z"/></svg>
-                        </span>
-                        <span class="category-name">1440p</span>
-                        <span class="category-meta">The sweet spot for high-refresh gaming</span>
-                        <span class="category-start">From $1,769.99</span>
+                    <button class="tier-card tier-card-cobalt" type="button" data-category="1440p" aria-label="Shop 1440p gaming PCs">
+                        <span class="tier-top"><span class="tier-num">02</span><span class="tier-arrow" aria-hidden="true">↗</span></span>
+                        <span class="tier-name">1440p</span>
+                        <span class="tier-desc">The sweet spot for high-refresh gaming.</span>
+                        <span class="tier-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <span class="tier-foot"><span>From</span><strong>$1,769.99</strong></span>
                     </button>
 
-                    <button class="category-card" type="button" data-category="4K">
-                        <span class="category-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.4 5.8L20 11l-5.6 2.2L12 19l-2.4-5.8L4 11l5.6-2.2L12 3Z"/></svg>
-                        </span>
-                        <span class="category-name">4K Ultra</span>
-                        <span class="category-meta">Max settings, ray tracing, and big screens</span>
-                        <span class="category-start">From $3,449.99</span>
+                    <button class="tier-card tier-card-ink" type="button" data-category="4K" aria-label="Shop 4K Ultra gaming PCs">
+                        <span class="tier-top"><span class="tier-num">03</span><span class="tier-arrow" aria-hidden="true">↗</span></span>
+                        <span class="tier-name">4K Ultra</span>
+                        <span class="tier-desc">Max settings, ray tracing, and big screens.</span>
+                        <span class="tier-meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <span class="tier-foot"><span>From</span><strong>$3,449.99</strong></span>
                     </button>
-
                 </div>
-
             </div>
         </section>
 
-
         <!-- SHOP -->
-        <section class="shop section" id="shop">
+        <section class="shop-section" id="shop">
             <div class="container">
-
-                <div class="section-head">
-                    <span class="eyebrow">The lineup</span>
-                    <h2>Twelve prebuilt PCs. Three trusted stores.</h2>
-                    <p>Real builds sold on Newegg, Amazon, and Walmart. Prices and stock were checked on December 21, 2026.</p>
+                <div class="section-head shop-head">
+                    <div>
+                        <span class="eyebrow">02 / The lineup</span>
+                        <h2>Twelve builds.<br><em>Zero guesswork.</em></h2>
+                    </div>
+                    <p class="section-aside">
+                        Filter by resolution and store, search by GPU or CPU, then open any
+                        card for the full spec sheet and the store listing.
+                    </p>
                 </div>
 
                 <div class="shop-toolbar">
+                    <div class="toolbar-top">
+                        <div class="tool-group">
+                            <span class="tool-label">Resolution</span>
+                            <div class="filter-row" id="filter-row" role="group" aria-label="Filter builds by resolution">
+                                <button class="filter-chip is-active" type="button" data-filter="All" aria-pressed="true">All PCs</button>
+                                <button class="filter-chip" type="button" data-filter="1080p" aria-pressed="false">1080p</button>
+                                <button class="filter-chip" type="button" data-filter="1440p" aria-pressed="false">1440p</button>
+                                <button class="filter-chip" type="button" data-filter="4K" aria-pressed="false">4K</button>
+                            </div>
+                        </div>
 
-                    <div class="filter-row" id="filter-row" role="group" aria-label="Filter builds by resolution">
-                        <button class="filter-chip is-active" type="button" data-filter="All" aria-pressed="true">All PCs</button>
-                        <button class="filter-chip" type="button" data-filter="1080p" aria-pressed="false">1080p</button>
-                        <button class="filter-chip" type="button" data-filter="1440p" aria-pressed="false">1440p</button>
-                        <button class="filter-chip" type="button" data-filter="4K" aria-pressed="false">4K</button>
-                    </div>
-
-                    <div class="filter-row" id="retailer-row" role="group" aria-label="Filter builds by store">
-                        <button class="filter-chip is-active" type="button" data-retailer="All" aria-pressed="true">All stores</button>
-                        <button class="filter-chip" type="button" data-retailer="Newegg" aria-pressed="false">Newegg</button>
-                        <button class="filter-chip" type="button" data-retailer="Amazon" aria-pressed="false">Amazon</button>
-                        <button class="filter-chip" type="button" data-retailer="Walmart" aria-pressed="false">Walmart</button>
+                        <div class="tool-group">
+                            <span class="tool-label">Store</span>
+                            <div class="filter-row" id="retailer-row" role="group" aria-label="Filter builds by store">
+                                <button class="filter-chip is-active" type="button" data-retailer="All" aria-pressed="true">All stores</button>
+                                <button class="filter-chip" type="button" data-retailer="Newegg" aria-pressed="false">Newegg</button>
+                                <button class="filter-chip" type="button" data-retailer="Amazon" aria-pressed="false">Amazon</button>
+                                <button class="filter-chip" type="button" data-retailer="Walmart" aria-pressed="false">Walmart</button>
+                            </div>
+                        </div>
                     </div>
 
                     <div class="shop-tools">
@@ -184,22 +214,26 @@
                             <input id="search-input" type="search" placeholder="Search by brand, GPU, or CPU" autocomplete="off">
                         </div>
 
-                        <label class="sr-only" for="sort-select">Sort builds</label>
-                        <select id="sort-select" class="sort-select">
-                            <option value="featured">Sort: Featured</option>
-                            <option value="price-asc">Price: Low to high</option>
-                            <option value="price-desc">Price: High to low</option>
-                        </select>
+                        <div class="sort-box">
+                            <label class="sr-only" for="sort-select">Sort builds</label>
+                            <select id="sort-select" class="sort-select">
+                                <option value="featured">Sort: Featured</option>
+                                <option value="price-asc">Price: Low to high</option>
+                                <option value="price-desc">Price: High to low</option>
+                            </select>
+                        </div>
                     </div>
-
                 </div>
 
-                <p class="results-count" id="results-count" aria-live="polite">Showing 12 builds</p>
-                <p class="shop-note">Prices and stock were checked on December 21, 2026 and can change at any time. Product photos come from each store listing.</p>
+                <div class="shop-status">
+                    <p class="results-count" id="results-count" aria-live="polite">Showing 12 builds</p>
+                    <p class="shop-note">Prices and stock were checked on December 21, 2026 and can change at any time. Product photos come from each store listing.</p>
+                </div>
 
                 <div class="product-grid" id="product-grid"></div>
 
                 <div class="empty-state" id="empty-state" hidden>
+                    <span class="empty-mark" aria-hidden="true">0</span>
                     <h3>No builds found</h3>
                     <p>Try a different search or clear the filters.</p>
                     <button class="btn btn-primary" type="button" id="clear-filters">Clear filters</button>
@@ -208,176 +242,234 @@
                 <noscript>
                     <p class="noscript-note">This demo store needs JavaScript to show builds and the cart.</p>
                 </noscript>
-
             </div>
         </section>
-
 
         <!-- TOP DEAL -->
         <section class="deal-section" id="deal">
             <div class="container">
-
                 <div class="deal-card">
-
-                    <div class="deal-media">
-                        <img src="https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg"
-                             alt="Black ABS Cyclone Aqua gaming PC tower with a glass side panel and blue and purple RGB fans"
-                             loading="lazy" width="1280" height="1364">
-                    </div>
-
                     <div class="deal-copy">
-                        <span class="eyebrow eyebrow-alt">Top deal right now · Newegg</span>
-                        <h2>Save $350 on the ABS Cyclone Aqua at Newegg.</h2>
-                        <p>
-                            A 1080p build with the RTX 5060, Core i5-14400F, 32GB of
-                            DDR4, and a 1TB NVMe SSD. Newegg lists $1,599.99 before
-                            this sale. Price checked December 21, 2026.
+                        <span class="eyebrow eyebrow-amber">03 / Top deal right now · Newegg</span>
+                        <h2><span class="deal-save">Save $350</span> on the ABS Cyclone Aqua.</h2>
+                        <p class="deal-text">
+                            A 1080p build with the RTX 5060, Core i5-14400F, 32GB of DDR4,
+                            and a 1TB NVMe SSD. Newegg lists $1,599.99 before this sale.
+                            Price checked December 21, 2026.
                         </p>
 
                         <div class="deal-price">
                             <strong>$1,249.99</strong>
                             <s>$1,599.99</s>
-                            <span class="deal-save">Save $350</span>
+                            <span class="deal-save-pill">Save $350</span>
                         </div>
 
-                        <button class="btn btn-primary" type="button" data-open="abs-cyclone-aqua">View the Cyclone Aqua</button>
+                        <div class="deal-actions">
+                            <button class="btn btn-amber" type="button" data-open="abs-cyclone-aqua">View the Cyclone Aqua <span aria-hidden="true">→</span></button>
+                            <a href="#faq" class="deal-link">How pricing works</a>
+                        </div>
                     </div>
 
+                    <div class="deal-media">
+                        <span class="deal-badge" aria-hidden="true">−$350</span>
+                        <img src="https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg"
+                             alt="Black ABS Cyclone Aqua gaming PC tower with a glass side panel and blue and purple RGB fans"
+                             loading="lazy" width="1280" height="1364" decoding="async">
+                        <div class="deal-media-foot">
+                            <span>Newegg listing</span>
+                            <strong>ABS Cyclone Aqua</strong>
+                        </div>
+                    </div>
                 </div>
-
             </div>
         </section>
 
+        <!-- SETUP EDIT -->
+        <section class="edit-section" aria-label="Setup inspiration">
+            <div class="container edit-grid">
+                <figure class="edit-media">
+                    <img src="images/editorial-setup.jpg"
+                         alt="Real gaming desk setup with a tower, two monitors, keyboard and headset lit in pink, red and blue"
+                         width="1800" height="1200" loading="lazy" decoding="async">
+                    <figcaption>
+                        <span>Setup inspiration</span>
+                        Real desk, real gear — not tied to any single build.
+                    </figcaption>
+                </figure>
+
+                <div class="edit-copy">
+                    <span class="eyebrow">04 / The setup edit</span>
+                    <h2>Built for the desk you <em>actually want.</em></h2>
+                    <p class="edit-text">
+                        Start with a resolution, then choose the store you trust. Every card
+                        shows the real GPU, CPU, memory and storage, plus the date we last
+                        checked the price.
+                    </p>
+
+                    <ul class="edit-list">
+                        <li>
+                            <span>01</span>
+                            <div><strong>Real listing photos</strong><p>See the exact PC each store lists.</p></div>
+                        </li>
+                        <li>
+                            <span>02</span>
+                            <div><strong>Dated prices, no surprises</strong><p>Every price is tied to December 21, 2026.</p></div>
+                        </li>
+                        <li>
+                            <span>03</span>
+                            <div><strong>Buy at the source</strong><p>Every build links to Newegg, Amazon or Walmart.</p></div>
+                        </li>
+                    </ul>
+
+                    <a href="#shop" class="btn btn-dark">Browse all 12 builds <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
 
         <!-- HOW IT WORKS -->
-        <section class="why section" id="why">
+        <section class="why-section" id="why">
             <div class="container">
-
                 <div class="section-head">
-                    <span class="eyebrow">How this demo works</span>
-                    <h2>Real store listings. Fresh, dated prices.</h2>
+                    <div>
+                        <span class="eyebrow">05 / How this demo works</span>
+                        <h2>Real store listings.<br><em>Fresh, dated prices.</em></h2>
+                    </div>
+                    <p class="section-aside">
+                        VOLTIX does not sell, ship, or service PCs. It helps you compare real
+                        builds, then sends you to the store that does.
+                    </p>
                 </div>
 
                 <div class="why-grid">
-
-                    <div class="why-card">
-                        <span class="why-icon" aria-hidden="true">
+                    <article class="why-card">
+                        <div class="why-top"><span class="why-num">01</span><span class="why-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/><path d="m9.5 12 1.8 1.8 3.4-3.6"/></svg>
-                        </span>
+                        </span></div>
                         <h3>Specs match the listing</h3>
                         <p>CPU, GPU, memory, storage, and power supply come straight from each Newegg, Amazon, or Walmart listing.</p>
-                    </div>
+                    </article>
 
-                    <div class="why-card">
-                        <span class="why-icon" aria-hidden="true">
+                    <article class="why-card why-card-featured">
+                        <div class="why-top"><span class="why-num">02</span><span class="why-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.7"/><circle cx="17" cy="18" r="1.7"/></svg>
-                        </span>
+                        </span></div>
                         <h3>Buy at the store, not here</h3>
                         <p>Every build links to its Newegg, Amazon, or Walmart page. VOLTIX does not sell or ship PCs.</p>
-                    </div>
+                    </article>
 
-                    <div class="why-card">
-                        <span class="why-icon" aria-hidden="true">
+                    <article class="why-card">
+                        <div class="why-top"><span class="why-num">03</span><span class="why-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 1 1 2 8"/><path d="M4 4v5h5"/></svg>
-                        </span>
+                        </span></div>
                         <h3>Fresh, dated prices</h3>
                         <p>All prices and "was" prices were checked on December 21, 2026. Stores can change prices at any time.</p>
-                    </div>
+                    </article>
 
-                    <div class="why-card">
-                        <span class="why-icon" aria-hidden="true">
+                    <article class="why-card">
+                        <div class="why-top"><span class="why-num">04</span><span class="why-icon" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 9.5 4-1.3 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
-                        </span>
+                        </span></div>
                         <h3>Demo storefront</h3>
                         <p>The cart and checkout do not take payment or place orders. This site is a web design portfolio project.</p>
-                    </div>
-
+                    </article>
                 </div>
-
             </div>
         </section>
 
-
         <!-- FAQ -->
-        <section class="faq section" id="faq">
-            <div class="container">
-
-                <div class="section-head">
-                    <span class="eyebrow">Questions &amp; answers</span>
-                    <h2>Good to know before you browse.</h2>
+        <section class="faq-section" id="faq">
+            <div class="container faq-layout">
+                <div class="faq-intro">
+                    <span class="eyebrow">06 / Questions &amp; answers</span>
+                    <h2>Good to know <em>before you browse.</em></h2>
+                    <p>
+                        VOLTIX is a demo storefront built as a portfolio project.
+                        Here is exactly how the listings, prices, photos, and cart work.
+                    </p>
+                    <a href="#shop" class="faq-back">Back to the lineup <span aria-hidden="true">↑</span></a>
                 </div>
 
                 <div class="faq-list">
-
-                    <details class="faq-item">
-                        <summary>Where do these PCs come from?</summary>
-                        <p>
-                            Each build is a real prebuilt gaming PC sold on
-                            Newegg, Amazon, or Walmart. The "View at" button on
-                            each build opens that store's listing in a new tab.
-                        </p>
+                    <details class="faq-item" open>
+                        <summary><span>Where do these PCs come from?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>
+                                Each build is a real prebuilt gaming PC sold on Newegg, Amazon,
+                                or Walmart. The "View at" button on each build opens that store's
+                                listing in a new tab.
+                            </p>
+                        </div>
                     </details>
 
                     <details class="faq-item">
-                        <summary>How current are the prices?</summary>
-                        <p>
-                            Every price and "was" price was checked on
-                            December 21, 2026. Stores can change prices at any
-                            time, so the price on the store listing applies.
-                            Prices do not include tax or shipping.
-                        </p>
+                        <summary><span>How current are the prices?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>
+                                Every price and "was" price was checked on December 21, 2026.
+                                Stores can change prices at any time, so the price on the store
+                                listing applies. Prices do not include tax or shipping.
+                            </p>
+                        </div>
                     </details>
 
                     <details class="faq-item">
-                        <summary>Who handles shipping, returns, and warranty?</summary>
-                        <p>
-                            The store you buy from. VOLTIX does not sell, ship,
-                            or service PCs. Check the store listing for its
-                            shipping, return, and warranty terms.
-                        </p>
+                        <summary><span>Who handles shipping, returns, and warranty?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>
+                                The store you buy from. VOLTIX does not sell, ship, or service
+                                PCs. Check the store listing for its shipping, return, and
+                                warranty terms.
+                            </p>
+                        </div>
                     </details>
 
                     <details class="faq-item">
-                        <summary>Where do the photos come from?</summary>
-                        <p>
-                            Each build uses a photo from its Newegg, Amazon, or
-                            Walmart listing, so you see the exact PC. The home
-                            page setup image is an illustration made for this
-                            demo, based on the ABS Cyclone Aqua listing photo.
-                        </p>
+                        <summary><span>Where do the photos come from?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>
+                                Each build uses a photo from its Newegg, Amazon, or Walmart
+                                listing, so you see the exact PC. The home hero and setup
+                                inspiration images are real editorial photos from Pexels
+                                (see Photo credits), not images of a specific listed build.
+                            </p>
+                        </div>
                     </details>
 
                     <details class="faq-item">
-                        <summary>Is this a real store?</summary>
-                        <p>
-                            No. VOLTIX is a demo storefront made as a web design
-                            portfolio project. No orders, payments, or deliveries
-                            take place. Product names, brands, and logos belong
-                            to their owners. Product photos come from the store
-                            listings, and the home page setup image is an
-                            illustration made for this demo. VOLTIX is not
-                            affiliated with Newegg, Amazon, or Walmart.
-                        </p>
+                        <summary><span>Is this a real store?</span><span class="faq-plus" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>
+                                No. VOLTIX is a demo storefront made as a web design portfolio
+                                project. No orders, payments, or deliveries take place. Product
+                                names, brands, and logos belong to their owners. Product photos
+                                come from the store listings, and the hero and setup images are
+                                real editorial photos from Pexels. VOLTIX is not affiliated
+                                with Newegg, Amazon, or Walmart.
+                            </p>
+                        </div>
                     </details>
-
                 </div>
-
             </div>
         </section>
 
     </main>
 
-
     <!-- FOOTER -->
     <footer class="site-footer">
-
         <div class="container">
+            <div class="footer-hero">
+                <p class="footer-kicker">VOLTIX · Demo storefront</p>
+                <p class="footer-statement">Real rigs.<br><span>Real prices.</span></p>
+                <a href="#top" class="footer-top-link">Back to top <span aria-hidden="true">↑</span></a>
+            </div>
 
             <div class="footer-grid">
-
                 <div class="footer-brand">
-                    <a href="#top" class="brand" aria-label="VOLTIX home">
-                        <img class="brand-logo" src="logo.svg" alt="VOLTIX" width="164" height="38">
+                    <a href="#top" class="brand brand-light" aria-label="VOLTIX home">
+                        <span class="brand-emblem" aria-hidden="true">
+                            <svg viewBox="0 0 32 32"><path d="M19.4 2.5 5.5 18.2h8.4L11 29.5l14.6-17.1h-8.8z"/></svg>
+                        </span>
+                        <span class="brand-word">VOLTIX</span>
                     </a>
                     <p>Prebuilt gaming PCs from Newegg, Amazon, and Walmart, in one place. Demo storefront — no real orders or payments.</p>
                 </div>
@@ -399,38 +491,37 @@
 
                 <div class="footer-col">
                     <h4>Explore</h4>
-                    <a href="#shop">All gaming PCs</a>
+                    <a href="#tiers">Shop by resolution</a>
                     <a href="#deal">Top deal</a>
-                    <a href="#why">How it works</a>
+                    <a href="#why">Price checks</a>
                 </div>
-
             </div>
 
             <div class="footer-bottom">
                 <p>© 2026 VOLTIX. Demo storefront — no real orders or payments. Not affiliated with Newegg, Amazon, or Walmart.</p>
-                <p>Product photos from store listings. Home page setup image is an illustration made for this demo.</p>
+                <p>Product photos from store listings. Hero and setup photos are real editorial photos from Pexels.</p>
             </div>
 
             <details class="credits" id="credits">
                 <summary>Photo credits</summary>
                 <ul>
                     <li>Product photos come from each Newegg, Amazon, and Walmart listing. They belong to their owners.</li>
-                    <li>Home page setup image: an illustration made for this demo, based on the ABS Cyclone Aqua listing photo. It is not a photo of a physical PC.</li>
+                    <li>Hero photo: real gaming setup by Atahan Demir on Pexels. Setup inspiration photo: real gaming setup by Ron Lach on Pexels.</li>
+                    <li>Product names, brands, and logos shown in the photos and listings belong to their owners. VOLTIX does not sell, ship, or service PCs.</li>
                 </ul>
             </details>
-
         </div>
-
     </footer>
-
 
     <!-- CART DRAWER -->
     <div class="drawer-overlay" id="drawer-overlay" hidden></div>
 
     <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
-
         <div class="cart-head">
-            <h2>Your cart <span id="cart-drawer-count"></span></h2>
+            <div>
+                <span class="cart-kicker">Your selection</span>
+                <h2>Your cart <span id="cart-drawer-count"></span></h2>
+            </div>
             <button type="button" class="icon-btn" id="cart-close" aria-label="Close cart">✕</button>
         </div>
 
@@ -460,21 +551,16 @@
             <p class="checkout-notice" id="checkout-notice" role="alert" tabindex="-1" hidden></p>
             <p class="cart-demo-note">Demo store — checkout does not take payment.</p>
         </div>
-
     </aside>
-
 
     <!-- PRODUCT DETAILS MODAL -->
     <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-
         <div class="modal-backdrop" data-close-modal></div>
 
         <div class="modal-card">
-
             <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close build details">✕</button>
 
             <div class="modal-grid">
-
                 <div class="modal-media">
                     <img id="modal-img" src="" alt="">
                 </div>
@@ -506,13 +592,9 @@
 
                     <p class="modal-perks">Photo from the store listing · Demo store, no payment is taken here.</p>
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 
     <!-- TOAST -->
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
