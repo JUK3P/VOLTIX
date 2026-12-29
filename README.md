@@ -9,7 +9,7 @@ VOLTIX is a demo storefront that lists real prebuilt gaming PCs sold on Newegg, 
 - One static page: HTML, CSS, and plain JavaScript. No build step.
 - 12 real prebuilt gaming PCs, 4 from each store: Newegg, Amazon, and Walmart.
 - Prices, "was" prices, stock, and photos were checked on December 21, 2026. Each build links to its store listing.
-- Each build card, build detail, and top deal uses a product photo from the store's own listing image. Eight listing photos are saved in `images/products/`; four Newegg photos load from Newegg's image server. See [CREDITS.md](CREDITS.md).
+- Each build card, build detail, and top deal uses a real product photo of that build. Nine product photos are saved in `images/products/`; three Newegg photos load from Newegg's image server. See [CREDITS.md](CREDITS.md).
 - The hero and setup-inspiration photos are real editorial photographs from Pexels, not AI images and not photos of a specific listed build.
 - Filter by resolution (1080p, 1440p, 4K) and by store, search, sort, open build details, and use a cart saved in the browser.
 - "Next-gen tech atelier" design system: cloud-white base, ink navy, cobalt-to-violet accent, amber highlights, Sora and DM Sans type, with JetBrains Mono for spec labels.
@@ -26,7 +26,7 @@ This is not a real store. VOLTIX does not sell, ship, or service PCs, and it is 
 - `script.js` — build data and all interactions
 - `images/hero-gaming-setup.jpg` — real hero photo (Pexels, Atahan Demir)
 - `images/editorial-setup.jpg` — real setup-inspiration photo (Pexels, Ron Lach)
-- `images/products/` — eight local listing photos
+- `images/products/` — nine local product photos
 - `logo.svg` — VOLTIX logo (emblem and wordmark)
 - `favicon.svg` — site icon (emblem only)
 - `CREDITS.md` — photo and image credits

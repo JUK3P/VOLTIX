@@ -27,7 +27,7 @@ const PRODUCTS = [
             "1TB PCIe 4.0 NVMe SSD",
             "ABS AC 95-B air cooler · 650W 80+ Gold PSU · Windows 11 Home"
         ],
-        img: "https://c1.neweggimages.com/productimage/nb1280/83-362-066-02.jpg",
+        img: "images/products/abs-cyclone-aqua.jpg",
         alt: "Black ABS Cyclone Aqua gaming PC tower with a glass side panel and blue and purple RGB fans",
         url: "https://www.newegg.com/abs-cyclone-aqua-gaming-desktop-pc-geforce-rtx-5060-intel-core-i5-14400f-32gb-ddr4-1tb-nvme-ssd-c1a45n56r5/p/N82E16883362066"
     },
